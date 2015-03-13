@@ -1,9 +1,11 @@
 Required:
 
+For 10 coaches + 30 learners:
+
 | Thing | Price |
 | ----- | ----- |
-| Food | ??? |
-| Drinks | ??? |
+| Food  | 650 Euros |
+| Drinks / Coffee | 200 euros |
 
 Nice to have:
 
@@ -11,3 +13,5 @@ Nice to have:
 | ----- | ----- |
 | T-Shirts | ??? |
 | other swag | ??? |
+
+Estimates copied from http://guides.railsgirls.com/guide/
