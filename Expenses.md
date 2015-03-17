@@ -14,5 +14,6 @@ Nice to have:
 | T-Shirts | ??? |
 | other swag | ??? |
 | stickers | ??? |
+| pins | ??? |
 
 Estimates copied from http://guides.railsgirls.com/guide/
