@@ -11,7 +11,7 @@ Nice to have:
 
 | Thing | Price |
 | ----- | ----- |
-| 10 T-Shirts | 200 euros |
+| 10 T-Shirts for coaches / orgas | 200 euros |
 | other swag | ??? |
 | 600 Temporary Tattoos | ??? |
 | pins | ??? |
