@@ -13,7 +13,7 @@ Nice to have:
 | ----- | ----- |
 | T-Shirts | ??? |
 | other swag | ??? |
-| stickers | ??? |
+| 600 Temporary Tattoos | ??? |
 | pins | ??? |
 
 Estimates copied from http://guides.railsgirls.com/guide/
