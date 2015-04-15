@@ -13,7 +13,7 @@ Nice to have:
 | ----- | ----- |
 | 10 T-Shirts for coaches / orgas | 200 euros |
 | other swag | ??? |
-| 1000 Temporary Tattoos | ~ 450 |
+| 1000 Temporary Tattoos | 450 euros |
 | pins | ??? |
 
 Estimates copied from http://guides.railsgirls.com/guide/
