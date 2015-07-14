@@ -30,6 +30,7 @@ community. If you're stuck with something, people are there to help!
     joined the Slack team, ping @martinklepsch or @plexus to be invited to
     the private room. :-)
 -   Participate in the Chestnut forums. This is your private corner of the internet, where you can keep in touch, and continue learning. You should have received your invite via mail during the event. 
+http://chestnut.aren.io/t/welcome-clojurebridge/52/1  
 -   Come to the [Berlin Clojure meetup](http://www.meetup.com/Clojure-Berlin/events/222655704/). The Berlin Clojure Community meets
     about once a month in changing locations for talks and socializing. Often
     the discussions can be in-depth but in general the crowd is open for all
