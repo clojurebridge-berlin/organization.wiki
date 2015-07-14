@@ -7,7 +7,7 @@ dabei neue Sachen zu lernen und andere dabei zu unterstützen.
 Der Workshop am letzten Wochenende war der erste ClojureBridge Workshop
 in Berlin überhaupt. Wir hoffen, dass es noch viele Weitere geben wird
 und würden daher gern deine Meinung hören und Ideen, wie wir den nächsten Workshop noch besser machen können erfahren.
-Dafür haben wir einen kleinen Fragebogen erstellt: http://goo.gl/forms/BZAcQ9xYd5
+Dafür haben wir [einen kleinen Fragebogen erstellt](http://goo.gl/forms/BZAcQ9xYd5).
 
 Wie Andrei in seinem Vortrag erwähnt hat, würden wir euch sehr gern
 weiterhin beim Lernen unterstützen. Dafür gibt es einige Optionen:
