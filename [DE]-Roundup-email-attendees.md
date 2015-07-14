@@ -16,22 +16,14 @@ weiterhin beim Lernen unterstützen. Dafür gibt es einige Optionen:
 
 **Tritt einer Projekt Gruppe bei.** Projekt Gruppen treffen sich alle ein oder zwei Wochen und lernen neue Sachen während sie gemeinsam an selbst gewählten Projekten arbeiten.
 ClojureBridge Berlin selbst ist ein Projekt einer solchen Projekt Gruppe: [CLJ Art Collective <3](https://cljart.github.io/).
-Wenn du interessiert daran bist einer Projekt Gruppe beizutreten, fülle einfach das Formular aus, das Andrei erstellt hat: https://docs.google.com/forms/d/1SKgmm7f59unYFb4vNhJVRAcvUG7IpolUR9C8jRdDaw4/viewform
+Wenn du interessiert daran bist einer Projekt Gruppe beizutreten, fülle einfach [das Formular aus, das Andrei erstellt hat](https://docs.google.com/forms/d/1SKgmm7f59unYFb4vNhJVRAcvUG7IpolUR9C8jRdDaw4/viewform).
 
-**Join the community.** As we mentioned during the event there are a
-couple of ways to stay connected to the Berlin and worldwide Clojure
-community. If you're stuck with something, people are there to help!
+**Werde Teil der Community.** 
+Wie wir während des Events schon erwähnten gibt es viele Wege mit der Berliner und weltweiten Clojure Community in Kontakt zu bleiben. Wenn du jemals Probleme hast und nicht weiter kommst, ist immer jemand da um zu helfen!
 
--   Join the Slack chat. Slack is a chat app for teams often used by companies,
-    but also many communities created Slack teams. The [clojurians.net](http://clojurians.net)
-    Slack team has about 1900 members, most of them very happy to help
-    beginners. We also created a room #clojurebridge-berlin, which is
-    private, i.e. only attendees and coaches are in there. After you've
-    joined the Slack team, ping @martinklepsch or @plexus to be invited to
-    the private room. :-)
--   Participate in the Chestnut forums. This is your private corner of the internet, where you can keep in touch, and continue learning. In contrast to Slack it works more like a forum on a mailing list basis. You should have received your invite via mail during the event. If not, we can invite you again. Just send us a mail.
-http://chestnut.aren.io/t/welcome-clojurebridge/52/1  
--   Come to the [Berlin Clojure meetup](http://www.meetup.com/Clojure-Berlin/events/222655704/). The Berlin Clojure Community meets
-    about once a month in changing locations for talks and socializing. Often
-    the discussions can be in-depth but in general the crowd is open for all
-    levels of experience.
+- Komm in den Slack Chat. 
+  Slack ist eine Chat App für Teams die größtenteils von Unternehmen verwendet wird. Mittlerweile haben aber auch zahlreiche Communities Slack Teams eingerichtet. Das [clojurians.net](http://clojurians.net) Slack Team hat ca. 1900 Mitglieder, die Meisten davon immer glücklich bei Problemen jeder Art zu helfen. Wir haben außerdem einen privaten Raum #clojurebridge-berlin erstellt, der nur für Teilnehmer ist. Nachdem du dem Slack Team beigetreten bist, schreib eine Nachricht an @martinklepsch oder @plexus um in den privaten Raum eingeladen zu werden :-)
+- Beteilige dich in den Chestnut Foren. 
+Das ist euer privater Raum im Internet, wo ihr in Kontakt bleiben und euch austauschen könnt. Im Vergleich zu Slack sind die Foren eher wie eine Mailingliste. Eine Einladung solltest du nach dem Event per Email erhalten haben, wenn nicht, sag uns einfach kurz Bescheid. http://chestnut.aren.io/t/welcome-clojurebridge/52/1  
+- Komm zum [Berlin Clojure meetup](http://www.meetup.com/Clojure-Berlin/events/222655704/). 
+  Die Berliner Clojure Community trifft sich einmal im Monat in sich ändernden Lokalitäten für Vorträge und anderweitigen Austausch. Oft sind die Diskussionen tiefergehend aber im Allgemeinen sind Interessierte aller Erfahrungslevel willkommen.
