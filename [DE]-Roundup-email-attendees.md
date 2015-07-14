@@ -28,7 +28,7 @@ Das ist euer privater Raum im Internet, wo ihr in Kontakt bleiben und euch austa
 - Komm zum [Berlin Clojure meetup](http://www.meetup.com/Clojure-Berlin/events/222655704/). 
   Die Berliner Clojure Community trifft sich einmal im Monat in sich ändernden Lokalitäten für Vorträge und anderweitigen Austausch. Oft sind die Diskussionen tiefergehend aber im Allgemeinen sind Interessierte aller Erfahrungslevel willkommen.
 
-Solltet ihr Fragen jeglicher Art haben, antwortet einfach auf diese Email. 
+Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns euch bald wiederzusehen.
 
 Liebe Grüße, euer Organisatoren-Team.
