@@ -12,6 +12,8 @@ the event. We created a short (5min) survey for that: http://goo.gl/forms/BZAcQ9
 As Andrei said in his talk, if you want to keep learning we're excited
 to support you. There are a couple of options here:
 
+**On your own.** If you want to study on your own and have a good reference we can recommend this book to you: http://www.braveclojure.com/
+
 **Join a project group.** Project groups get together every one or two
 weeks and work on fun projects while learning new things.
 ClojureBridge Berlin itself has been a project of such project
