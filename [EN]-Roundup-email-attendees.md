@@ -37,3 +37,9 @@ http://chestnut.aren.io/t/welcome-clojurebridge/52/1
     about once a month in changing locations for talks and socializing. Often
     the discussions can be in-depth but in general the crowd is open for all
     levels of experience.
+
+If you have questions of any kind, just reply to this email.
+Anyways we're already looking forward to seeing you again.
+
+Best wishes, your Organizers-Team.
+(Arne, Bettina, Jelle, Malwine, Martin, Nicola)
