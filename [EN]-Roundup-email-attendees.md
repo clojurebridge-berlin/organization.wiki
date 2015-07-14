@@ -7,7 +7,7 @@ things and helping others doing so. We certainly did.
 This was the first time we organized a ClojureBridge workshop in
 Berlin but hopefully not the last. To make future events even more
 awesome **we would love to hear your opinion** and gather feedback for
-the event. We created a short (5min) survey for that: http://goo.gl/forms/BZAcQ9xYd5
+the event. We created [a short (5min) survey](http://goo.gl/forms/BZAcQ9xYd5) for that.
 
 As Andrei said in his talk, if you want to keep learning we're excited
 to support you. There are a couple of options here:
