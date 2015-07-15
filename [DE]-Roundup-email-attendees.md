@@ -26,7 +26,7 @@ Wie wir während des Events schon erwähnten gibt es viele Wege mit der Berliner
 - Beteilige dich in den Chestnut Foren. 
 Das ist euer privater Raum im Internet, wo ihr in Kontakt bleiben und euch austauschen könnt. Im Vergleich zu Slack sind die Foren eher wie eine Mailingliste aufgebaut. Eine Einladung solltest du nach dem Event per Email erhalten haben, wenn nicht, sag uns einfach kurz Bescheid. http://chestnut.aren.io/t/welcome-clojurebridge/52/1  
 - Komm zum [Berlin Clojure meetup](http://www.meetup.com/Clojure-Berlin/events/222655704/). 
-  Die Berliner Clojure Community trifft sich einmal im Monat in sich ändernden Lokalitäten für Vorträge und anderweitigen Austausch. Oft sind die Diskussionen tiefergehend aber im Allgemeinen sind Interessierte aller Erfahrungslevel willkommen.
+  Die Berliner Clojure Community trifft sich einmal im Monat in sich ändernden Lokalitäten für Vorträge und anderweitigen Austausch. Oft sind die Diskussionen tiefergehend, aber im Allgemeinen sind Interessierte aller Erfahrungslevel willkommen.
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
