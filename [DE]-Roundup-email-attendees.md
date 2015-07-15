@@ -1,6 +1,6 @@
 LiebeTeilnehmerinnen und Teilnehmer des ClojureBridge Workshops,
 
-Zuallererst wollen wir uns bei Euch allen für euer Kommen bedanken.
+zuallererst wollen wir uns bei Euch allen für euer Kommen bedanken.
 Wir hoffen ihr hattet genauso viel Spaß wie wir 
 dabei neue Sachen zu lernen und andere dabei zu unterstützen. 
 
