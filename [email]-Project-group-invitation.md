@@ -4,13 +4,18 @@ As you heard during Julia's and Ariane's presentation, there's a weekly project 
 
 http://goo.gl/forms/e14S4wj27w
 
-The current group meets every Wednesday around 19:00, so the next gathering is tomorrow. You are very welcome to visit them to see what it's like. Just show up, and maybe bring a bit of food. It will be business as usual, meaning that people figure out how best to spend the evening based on who's there and what they want to work on. It's impossible for us to predict how many people will come. If the group becomes a lot bigger than it currently is then we might need a week or two to figure out logistics and make sure you have enough coaches around, so please bear with us.
+The current group meets every Wednesday around 19:00, so the next gathering is tomorrow. You are very welcome to visit us to see what it's like. As you may remember from the presentation, we start with dinner together - so if you like, bring a bit of vegetarian food. 
+This is a good chance to continue working on your project from Saturday, with fellow learners or a coach on your side. 
 
-The group meets at
+We're still gauging how high the interest is - if the group becomes a lot bigger than it currently is then we might need a week or two to figure out logistics and make sure you have enough coaches around, so please bear with us.
+
+The group meets at:
 
 Red Pineapple Media<br>
 Adalbertstr. 8<br>
 10999 Berlin-Kreuzberg (U1/U8 Kottbusser Tor)<br>
 
-Enter the gate and go to the back, ring the bell at Red Pineapple Media, it's on the second floor.
+Enter the gate and go to the back, ring the bell at Red Pineapple Media, it's on the second floor. 
+If you cannot find us please ring <franziskas number>.
 
+See you there! 
