@@ -16,6 +16,7 @@ This is a good chance to continue working on your project from Saturday, with fe
 
 We're still gauging how high the interest is - if the group becomes a lot bigger than it currently is then we might need a week or two to figure out logistics and make sure you have enough coaches around, so please bear with us.
 
+## 4) Directions 
 The group meets at:
 
 Red Pineapple Media<br>
