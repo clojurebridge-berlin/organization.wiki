@@ -8,9 +8,9 @@ The current group meets every Wednesday around 19:00, so the next gathering is t
 
 The group meets at
 
-Red Pineapple Media
-Adalbertstr. 8
-10999 Berlin-Kreuzberg (U1/U8 Kottbusser Tor)
+Red Pineapple Media<br>
+Adalbertstr. 8<br>
+10999 Berlin-Kreuzberg (U1/U8 Kottbusser Tor)<br>
 
 Enter the gate and go to the back, ring the bell at Red Pineapple Media, it's on the second floor.
 
