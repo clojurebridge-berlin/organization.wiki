@@ -1,3 +1,46 @@
 Welcome to the Clojurebridge Berlin organization wiki!
 
 We are currently planning the [[Summer 2016 Workshop|https://github.com/clojurebridge-berlin/organization/issues?utf8=%E2%9C%93&q=milestone%3A%22Summer+2016+Workshop%22+]]
+
+## Communication
+
+Organizing an event like ClojureBridge is 90% communication. We use different channels for different reasons, so it's important to know what goes where.
+
+[[This wiki|https://github.com/clojurebridge-berlin/organization/wiki/Home]] is for documenting our own process. By documenting things here we save ourselves work for the next workshop. Things that are only relevant do not go into the wiki, but instead go into...
+
+[[Github issues|https://github.com/clojurebridge-berlin/organization/issues]] are used both as a forum, and as a logbook by the core team. We open a thread for each major topic like sponsoring, attendee care, venue, and use those to keep track of progress.
+
+For individual todos we have a [[Trello Board|https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos]]. Whenever you have an hour you can go there and see what needs doing.
+
+Daily banter happens in the [[Slack channel|https://clojuredojo.slack.com/messages/clojurebridge-orga/team/]. Keep in mind that not everyone will see what you post in Slack, and eventually your posts will disappear or at least become hard to find. Make sure anything of importance also ends up in the wiki or in the Github issues.
+
+## Teams
+
+Responsibilities are split into different teams. All the teams can hang out together on Slack.
+
+### Core Team
+
+Do the planning, organizing, finances, arrange the venue, catering, deal with attendees, coaches, etc.
+
+* Meet every 3 to 4 weeks
+* Get notifications from the Github issues to stay in the loop
+* Get access to the Google account (forms, sheets, drive, email)
+* Should set up email forwarding from the Gmail account to their own email
+* Maintain the current list of Todos in Trello
+
+Recommended
+
+* Subscribe to the [[ClojureBridge Workshops|https://groups.google.com/forum/#!forum/clojurebridge-workshops]] Google Group
+
+Someone of the core team attends the monthly ClojureBridge Board meetings, to keep in touch with the ClojureBridge organization.
+
+### Volunteer Team
+
+Everyone who wants to help can be part of the volunteer team. You can invest as much or as little time as you have available. 
+
+The main place to watch for things you can do is [[the Trello board|https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos]]. If you need help or info to complete a task you can ask for it on Slack.
+
+The best thing to do is to meet occasionally in small groups to work on stuff together.
+
+### Curriculum Team
+
