@@ -1,9 +1,10 @@
 Find all emails here. They are ordered chronological.
-Attendees
+
+### Attendees
 * [[Attendee Signup Confirmation Email]]
 
-Coaches
+### Coaches
 * [[Fill me]]
 
-Sponsors
+### Sponsors
 * [[Fill me]]
