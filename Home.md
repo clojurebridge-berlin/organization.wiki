@@ -8,11 +8,11 @@ Organizing an event like ClojureBridge is 90% communication. We use different ch
 
 [[This wiki|https://github.com/clojurebridge-berlin/organization/wiki/Home]] is for documenting our own process. By documenting things here we save ourselves work for the next workshop. Things that are only relevant do not go into the wiki, but instead go into...
 
-[[Github issues|https://github.com/clojurebridge-berlin/organization/issues]] are used both as a forum, and as a logbook by the core team. We open a thread for each major topic like sponsoring, attendee care, venue, and use those to keep track of progress.
+**[[Github issues|https://github.com/clojurebridge-berlin/organization/issues]]** are used both as a **forum, and as a logbook** by the core team. We open a thread for each major topic like sponsoring, attendee care, venue, and use those to keep track of progress.
 
-For individual todos we have a [[Trello Board|https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos]]. Whenever you have an hour you can go there and see what needs doing.
+For individual **todos** we have a **[[Trello Board|https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos]]**. Whenever you have an hour you can go there and see what needs doing.
 
-Daily banter happens in the [[Slack channel|https://clojuredojo.slack.com/messages/clojurebridge-orga/team/]. Keep in mind that not everyone will see what you post in Slack, and eventually your posts will disappear or at least become hard to find. Make sure anything of importance also ends up in the wiki or in the Github issues.
+**Daily banter** happens in the **[[Slack channel|https://clojuredojo.slack.com/messages/clojurebridge-orga/team/]]**. Keep in mind that not everyone will see what you post in Slack, and eventually your posts will disappear or at least become hard to find. **Make sure anything of importance also ends up in the wiki or in the Github issues.**
 
 ## Teams
 
