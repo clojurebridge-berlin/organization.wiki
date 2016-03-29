@@ -6,7 +6,7 @@ We are currently planning the [[Summer 2016 Workshop|https://github.com/clojureb
 
 Organizing an event like ClojureBridge is 90% communication. We use different channels for different reasons, so it's important to know what goes where.
 
-[[This wiki|https://github.com/clojurebridge-berlin/organization/wiki/Home]] is for documenting our own process. By documenting things here we save ourselves work for the next workshop. Things that are only relevant do not go into the wiki, but instead go into...
+**[[This wiki|https://github.com/clojurebridge-berlin/organization/wiki/Home]]** is **for documenting** our own process. By documenting things here we save ourselves work for the next workshop. Things that are only relevant do not go into the wiki, but instead go into...
 
 **[[Github issues|https://github.com/clojurebridge-berlin/organization/issues]]** are used both as a **forum, and as a logbook** by the core team. We open a thread for each major topic like sponsoring, attendee care, venue, and use those to keep track of progress.
 
