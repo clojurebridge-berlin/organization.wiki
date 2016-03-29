@@ -1,5 +1,7 @@
 Welcome to the Clojurebridge Berlin organization wiki!
 
+* [[All email templates]]
+
 [[Sign up for orga|http://goo.gl/forms/G16XIszP7C]]
 
 We are currently planning the [[Summer 2016 Workshop|https://github.com/clojurebridge-berlin/organization/issues?utf8=%E2%9C%93&q=milestone%3A%22Summer+2016+Workshop%22+]]
