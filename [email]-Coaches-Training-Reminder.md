@@ -33,8 +33,8 @@ them to the training and we'll sort it there.
 **[Insert new sign up form here.]**
 
 Location:
-Wunderlist/Microsoft
-Karl-Liebknecht-Straße 32
+Wunderlist/Microsoft  
+Karl-Liebknecht-Straße 32  
 10178 Berlin
 
 Time:
