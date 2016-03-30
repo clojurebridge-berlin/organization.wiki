@@ -1,13 +1,15 @@
 <img align="left" width="150px" src="https://raw.githubusercontent.com/clojurebridge-berlin/clojurebridge-berlin.github.io/master/images/logo.png">
 
-Welcome to the Clojurebridge Berlin organization wiki!
+This wiki is for organizers of the Berlin chapter of [ClojureBridge](http://www.clojurebridge.org/). Maybe you're looking for our [website](http://clojurebridge-berlin.github.io/)?
 
-* [[All email templates]]
+We are currently planning the [[Summer 2016 Workshop|https://github.com/clojurebridge-berlin/organization/issues?utf8=%E2%9C%93&q=milestone%3A%22Summer+2016+Workshop%22+]] on 17/18 June 2016.
+
+[[Sign up to be part of the team|http://goo.gl/forms/G16XIszP7C]]
+
+## Navigation
+
+* [[Email templates|All email templates]]
 * [[Tasks and roles]]
-
-[[Sign up for orga|http://goo.gl/forms/G16XIszP7C]]
-
-We are currently planning the [[Summer 2016 Workshop|https://github.com/clojurebridge-berlin/organization/issues?utf8=%E2%9C%93&q=milestone%3A%22Summer+2016+Workshop%22+]]
 
 ## Communication
 
