@@ -1,6 +1,8 @@
 Find all emails here. They are ordered chronological. Every email should have a German and a English version. If any translation is missing please add a ticket with a link to the page to [Trello](https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos).
 
 ### Attendees
+* [[[email] Reachout Mail ClojureVerse]
+* [[[email] Reachout Mail RubyMonstas]
 * [[[email] Attendee Signup Confirmation Email]]
 * [[[email] Roundup email attendees]]
 * [[[email] Project group invitation]]
