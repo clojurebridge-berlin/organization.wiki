@@ -14,4 +14,5 @@ To be a coach please head here: **[Insert Coach Form Link]**
 We also have a new website up! http://clojurebridge-berlin.github.io/
 
 Looking forward to seeing many of you in **[Date]**!
+
 The ClojureBridge Berlin team
