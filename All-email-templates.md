@@ -1,4 +1,4 @@
-Find all emails here. They are ordered chronological.
+Find all emails here. They are ordered chronological. Every email should have a German and a English version. If any translation is missing please add a ticket with a link to the page to [Trello](https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos).
 
 ### Attendees
 * [[[email] Attendee Signup Confirmation Email]]
