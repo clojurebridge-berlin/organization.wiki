@@ -16,7 +16,8 @@ We would like to know upfront whether you’re still able to make it on the **[D
 
 If you are going to attend we will send you another mail with more details.
 
-<Optional: information about Euroclojure grants>
+> Optional: information about Euroclojure grants
+
 ClojureBridge Berlin Team
 
 --------------------------------
