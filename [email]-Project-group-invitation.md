@@ -1,3 +1,7 @@
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
+
+---
+
 Dear ClojureBridgers,
 
 As you heard during Julia's and Ariane's presentation, there's a weekly project group where students and coaches meet to continue learning. Three things related to project groups: 
