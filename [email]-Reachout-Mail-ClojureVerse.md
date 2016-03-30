@@ -2,9 +2,7 @@
 
 ---
 
-Sent to the closed Clojureverse group, 2015-12-13
-
----
+> Sent to the closed Clojureverse group, 2015-12-13
 
 Hello ClojureBridge alumni and coaches!
 
