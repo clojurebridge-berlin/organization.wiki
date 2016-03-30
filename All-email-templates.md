@@ -5,6 +5,7 @@ Before event:
 * [[[email] Reachout Mail ClojureVerse]]
 * [[[email] Reachout Mail RubyMonstas]]
 * [[[email] Attendee Signup Confirmation Email]]
+* [[[email] Selected Attendees]]
 
 After event:
 * [[[email] Roundup email attendees]]
