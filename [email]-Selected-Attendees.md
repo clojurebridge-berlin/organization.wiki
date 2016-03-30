@@ -2,10 +2,8 @@
 
 ---
 
-### Mail 1 - To the selected
-
 **Subject line:** ClojureBridge Workshop in Berlin - You are on board! Du bist dabei!  
-  
+
 **ENGLISH VERSION:**  
 Important:
 Please respond to this email ASAP confirming or declining, just a simple “I’m attending!” is already enough.
