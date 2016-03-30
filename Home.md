@@ -1,3 +1,5 @@
+<img align="left" src="https://raw.githubusercontent.com/clojurebridge-berlin/clojurebridge-berlin.github.io/master/images/logo.png">
+
 Welcome to the Clojurebridge Berlin organization wiki!
 
 * [[All email templates]]
