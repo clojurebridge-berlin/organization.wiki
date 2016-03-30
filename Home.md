@@ -1,4 +1,4 @@
-<img align="left" src="https://raw.githubusercontent.com/clojurebridge-berlin/clojurebridge-berlin.github.io/master/images/logo.png">
+<img align="left" width="150px" src="https://raw.githubusercontent.com/clojurebridge-berlin/clojurebridge-berlin.github.io/master/images/logo.png">
 
 Welcome to the Clojurebridge Berlin organization wiki!
 
