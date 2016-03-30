@@ -1,4 +1,4 @@
-To InnoQ who sponsored us already at the first workshop:
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
 
 --- 
 
