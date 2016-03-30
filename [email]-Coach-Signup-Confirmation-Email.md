@@ -11,7 +11,7 @@ organize a small, casual get-together for all coaches. Primarily this
 will focus on how to coach and getting an overview about the curriculum.
 
 We're planning to meet for a few hours in an evening similar to a
-usual meetup. We hope that most of you will be able to attend.
+usual meetup. 
 
 [Add exact date & location here.]
 
