@@ -1,6 +1,7 @@
 Welcome to the Clojurebridge Berlin organization wiki!
 
 * [[All email templates]]
+* [[Tasks and roles]]
 
 [[Sign up for orga|http://goo.gl/forms/G16XIszP7C]]
 
