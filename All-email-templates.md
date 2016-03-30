@@ -1,5 +1,7 @@
 Find all emails here. They are ordered chronological. Every email should have a German and a English version. If any translation is missing please add a ticket with a link to the page to [Trello](https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos).
 
+:warning: Be careful when copying and pasting. Some mails may contain old dates, names, locations. Please check twice.
+
 ### Attendees
 Before event:
 * [[[email] Reachout Mail ClojureVerse]]
