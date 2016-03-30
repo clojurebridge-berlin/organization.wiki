@@ -1,4 +1,4 @@
-Hello everyone!
+Hello!
 
 I'm writing to you because you are awesome and signed up to be
 a coach at the Berlin ClojureBridge event on **[DATE]**.  We're
