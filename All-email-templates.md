@@ -1,12 +1,12 @@
 Find all emails here. They are ordered chronological.
 
 ### Attendees
-* [[Attendee Signup Confirmation Email]]
+* [[[email] Attendee Signup Confirmation Email]]
 * [[[email] Roundup email attendees]]
 * [[[email] Project group invitation]]
 
 ### Coaches
-* [[Fill me]]
+* [[[email] Coach Signup Confirmation Email]]
 
 ### Sponsors
 * [[Fill me]]
