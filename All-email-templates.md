@@ -6,6 +6,7 @@ Before event:
 * [[[email] Reachout Mail RubyMonstas]]
 * [[[email] Attendee Signup Confirmation Email]]
 * [[[email] Selected Attendees]]
+* [[[email] Waitinglist Attendees]]
 
 After event:
 * [[[email] Roundup email attendees]]
