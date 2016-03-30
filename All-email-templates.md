@@ -12,5 +12,6 @@ Find all emails here. They are ordered chronological. Every email should have a 
 ### Sponsors
 * [[[email] Sponsor Mail InnoQ]]
 * [[[email] Sponsor Mail Cognitect]]
+* [[[email] Sponsor Mail Twilio]]
 
 // TODO for Malwine
