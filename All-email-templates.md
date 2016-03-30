@@ -7,6 +7,7 @@ Find all emails here. They are ordered chronological. Every email should have a 
 
 ### Coaches
 * [[[email] Coach Signup Confirmation Email]]
+* [[[email] Coaches Training Reminder]]
 
 ### Sponsors
 * [[Fill me]]
