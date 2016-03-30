@@ -1,3 +1,7 @@
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
+
+---
+
 Hello!
 
 I'm writing to you because you are awesome and signed up to be
