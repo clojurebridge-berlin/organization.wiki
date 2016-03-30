@@ -18,7 +18,7 @@ I’m grateful to all the companies who sponsored us. I know, however, that behi
 
 I’m happy that coaches really had a fun time:
 
-coach ClojureBridge hashtag on Twitter.png
+**[Picture Tweet]**
 
 As well as learners:
 
