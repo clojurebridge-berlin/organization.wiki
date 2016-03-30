@@ -1,3 +1,7 @@
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
+
+---
+
 Dear ClojureBridge Sponsors,
 
 **[Picture]**
