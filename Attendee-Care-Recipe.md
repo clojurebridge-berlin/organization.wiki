@@ -12,9 +12,9 @@ Copy it completely and work in the copy.
 
 2. Select attendees by random. To do this generate random numbers from 1 to the amount of applicants. How many get invited depends on how many coaches signed up and is decided by all organizers and clarified before. Add an extra `status` field in the beginning of the table where you note who got `invited`.
 
-3. Send an invite mail to all selected ones. You can use [this template]https://github.com/clojurebridge-berlin/organization/wiki/%5Bemail%5D-Selected-Attendees) for the mail. You may have to adjust dates and some information. Set a deadline to reply the mail by 3 to 4 days.
+3. Send an invite mail to all selected ones. You can use [this template](https://github.com/clojurebridge-berlin/organization/wiki/%5Bemail%5D-Selected-Attendees) for the mail. You may have to adjust dates and some information. Set a deadline to reply the mail by 3 to 4 days.
 
-4. Send a [mail to the rest telling them they are on the waiting list](https://github.com/clojurebridge-berlin/organization/wiki/%5Bemail%5D-Waitinglist-Attendees).
+4. Send a mail to the rest telling them [they are on the waiting list](https://github.com/clojurebridge-berlin/organization/wiki/%5Bemail%5D-Waitinglist-Attendees).
 
 5. Check the mails frequently. Whenever you hear back from the invited people update their status to either `accepted` or `declined`.
 
