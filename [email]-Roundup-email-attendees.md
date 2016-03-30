@@ -1,3 +1,7 @@
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
+
+---
+
 Dear attendees of last weekends ClojureBridge workshop,
 
 First of all we want to thank all of you for joining last weekends
