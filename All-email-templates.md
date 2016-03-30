@@ -18,5 +18,3 @@ After event:
 * [[[email] Sponsor Mail InnoQ]]
 * [[[email] Sponsor Mail Cognitect]]
 * [[[email] Sponsor Mail Twilio]]
-
-// TODO for Malwine
