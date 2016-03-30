@@ -10,6 +10,6 @@ Find all emails here. They are ordered chronological. Every email should have a 
 * [[[email] Coaches Training Reminder]]
 
 ### Sponsors
-* [[Fill me]]
+* [[[email] Sponsor Mail InnoQ]]
 
 // TODO for Malwine
