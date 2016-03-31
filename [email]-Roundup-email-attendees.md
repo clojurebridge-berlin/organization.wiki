@@ -1,6 +1,10 @@
 [◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
 
+:warning: This email needs rework and an update! :warning: 
+
 ---
+
+> **Subject line:** ClojureBridge berlin - feedback survey and learning groups  
 
 Dear attendees of last weekends ClojureBridge workshop,
 
