@@ -8,7 +8,7 @@
 
 Hey there!
 
-This is a reminder for you to please confirm your attendance for the workshop next weekend (______ and ____) by midnight tonight. A simple reply email with "I'm attending!" is enough.
+This is a reminder for you to please confirm your attendance for the workshop next weekend (**[DATE]** and **[DATE]**) by midnight tonight. A simple reply email with "I'm attending!" is enough.
 
 If we don't receive a reply by then we'll give your spot to applicants in the waiting list.
 
@@ -22,7 +22,7 @@ the ClojureBridge Berlin Team
 
 Hallo hallo!
 
-Diese Email soll dich daran erinnern deine Teilnahme für den Workshop nächstes Wochenende (___ und ____) zu bestätigen. Eine einfache Antwortemail mit "Ich bin dabei!" reicht aus.
+Diese Email soll dich daran erinnern deine Teilnahme für den Workshop nächstes Wochenende (**[DATE]** und **[DATE]**) zu bestätigen. Eine einfache Antwortemail mit "Ich bin dabei!" reicht aus.
 
 Falls wir keine Antwort erhalten bekommt eine Bewerberin von der Warteliste deinen Platz.
 
