@@ -19,6 +19,7 @@ Before event:
 After event:
 * [[[email] Roundup email attendees]]
 * [[[email] Project group invitation]]
+* [[[email] To all attendees who canceled]]
 
 ### Coaches
 * [[[email] Coach Signup Confirmation Email]]
