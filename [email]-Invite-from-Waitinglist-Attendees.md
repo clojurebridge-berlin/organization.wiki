@@ -12,6 +12,7 @@ A few spaces opened up and we now want to invite you to the workshop on the **[D
 Please let us know as soon as possible (but **[Date]** at the latest) if you can still make it on the said dates. A simple email reply with "I am attending!" is enough.
 
 Hopefully see you soon,
+
 ClojureBridge Berlin Team
 
 -------
