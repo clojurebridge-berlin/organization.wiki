@@ -11,6 +11,7 @@ Before event:
 * [[[email] Attendee Signup Confirmation Email]]
 * [[[email] Selected Attendees]]
 * [[[email] Waitinglist Attendees]]
+* [[[email] Waitinglist Reminder Attendees]]
 
 After event:
 * [[[email] Roundup email attendees]]
