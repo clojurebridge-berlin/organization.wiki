@@ -11,7 +11,7 @@ We are currently planning the [[Summer 2016 Workshop|https://github.com/clojureb
 * [[Email templates|All email templates]]
 * [[Tasks and roles]]
 * [[Attendee Care Recipe]]
-* [[Text for Event on ClojureBridge.org]]
+* [[Text for event on ClojureBridge.org]]
 
 ## Communication
 
