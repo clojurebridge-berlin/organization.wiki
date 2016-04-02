@@ -1,4 +1,4 @@
-Find all emails here. They are ordered chronological. Every attendee email should have a German and a English version. If any translation is missing please add a ticket with a link to the page to [Trello](https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos).
+Find all emails here. They are ordered chronological. Every attendee email should have a German and a English version. If any translation is missing please add a ticket with a link to the page to our [Trello Board](https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos).
 
 Sponsor and coach mails as well as reachout mails to English speaking groups are *English only*.
 
