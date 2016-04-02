@@ -7,7 +7,7 @@ Wir treffen uns am Freitag Abend, um die Software zu installieren, die wir brauc
 Für den Workshop braucht ihr einen Laptop mit einem aktuellen Betriebssystem(Linux, Windows or Mac). Falls du keinen Laptop hast oder Fragen zu deinem Gerät, schreib uns gerne eine Mail.
 
 Für alle anderen Frage, schreibt uns auch gerne: clojurebridge.berlin@gmail.com
-JETZT ANMELDEN: http://goo.gl/forms/OJI1CKszUt 
+JETZT ANMELDEN: **[INSERT FORM LINK]**
 
 ENGLISH:
 
