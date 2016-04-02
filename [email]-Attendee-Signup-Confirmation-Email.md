@@ -1,4 +1,7 @@
-```
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
+
+---
+
 Hi {{Your first name}},
 
 thanks for signing up for ClojureBridge Berlin on 17th and 18th June.
@@ -11,4 +14,3 @@ Wir haben deine Bewerbung erhalten und melden uns sobald die Anmeldefrist vergan
 
 Best,
 ClojureBridge Berlin Team 
-```
