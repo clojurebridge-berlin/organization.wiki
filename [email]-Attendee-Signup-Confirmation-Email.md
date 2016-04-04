@@ -10,10 +10,16 @@ Unfortunately places are limited so we can't yet guarantee you a spot. We will g
 
 If you're eager to get started you can already try Clojure in your browser: http://landofquil.we-do-fp.berlin/introclojure.html
 
+Best,
+ClojureBridge Berlin Team 
+
 ---
 
-Danke für dein Interesse am ClojureBridge Berlin Workshop am 17. und 18. Juni.
-Wir haben deine Bewerbung erhalten und melden uns sobald die Anmeldefrist vergangen ist (29. Mai). 
+Hi {{Your first name}},
 
-Best,
+du hast dich erfolgreich für ClojureBridge Berlin registriert. Der Workshop findet am Freitag, den 17. Juni und Samstag 18. Juni statt. Wir bitten dich, diese Daten zu notieren.
+
+Leider gibt es immer mehr Bewerbungen als wir Plätze anbieten können, deswegen melden wir uns nochmal nach dem Ende der Anmeldefrist und teilen dir mit, ob du ausgewählt wurdest.
+
+Bis dann,
 ClojureBridge Berlin Team 
