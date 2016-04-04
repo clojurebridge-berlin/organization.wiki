@@ -4,8 +4,11 @@
 
 Hi {{Your first name}},
 
-thanks for signing up for ClojureBridge Berlin on 17th and 18th June.
-We've received your application and will get back to you once signups have been closed (29th May).
+Congratulations, you are now registered for ClojureBridge Berlin! The workshop takes place on a Friday evening and Saturday during the day, 17th and 18th of June. Make sure to mark the date in your calendar!
+
+Unfortunately places are limited so we can't yet guarantee you a spot. We will get back to you once registration closes (29th May).
+
+If you're eager to get started you can already try Clojure in your browser: http://landofquil.we-do-fp.berlin/introclojure.html
 
 ---
 
