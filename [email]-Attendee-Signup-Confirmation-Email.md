@@ -17,9 +17,9 @@ ClojureBridge Berlin Team
 
 Hi {{Your first name}},
 
-du hast dich erfolgreich für ClojureBridge Berlin registriert. Der Workshop findet am Freitag, den 17. Juni und Samstag 18. Juni statt. Wir bitten dich, diese Daten zu notieren.
+du hast dich erfolgreich für ClojureBridge Berlin registriert. Der Workshop findet am Freitag, den 17. Juni und Samstag, den 18. Juni statt. Wir bitten dich, diese Daten zu notieren.
 
-Leider gibt es immer mehr Bewerbungen als wir Plätze anbieten können, deswegen melden wir uns nochmal nach dem Ende der Anmeldefrist und teilen dir mit, ob du ausgewählt wurdest.
+Leider gibt es immer mehr Bewerbungen als wir Plätze anbieten können, deswegen melden wir uns nochmal nach dem Ende der Anmeldefrist (am 29. Mai) und teilen dir mit, ob du ausgewählt wurdest.
 
 Bis dann,
 ClojureBridge Berlin Team 
