@@ -23,8 +23,8 @@ Registration closes 29th May. We'll be in touch after that, and look forward to 
 Best,
 The ClojureBridge Berlin Team
 
-[1] https://sekao.net/nightcode/
-[2] https://github.com/clojurebridge/curriculum
-[3] http://coaching.rubymonstas.org/
+- [1] https://sekao.net/nightcode/
+- [2] https://github.com/clojurebridge/curriculum
+- [3] http://coaching.rubymonstas.org/
 
 
