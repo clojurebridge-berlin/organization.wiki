@@ -2,6 +2,10 @@
 
 ---
 
+SUBJECT: [ClojureBridge Berlin] Thanks for signing up to coach!
+
+---
+
 Hi {{Your first name}},
 
 Thank you for your interest in coaching at ClojureBridge Berlin! It's people like you that make this great event possible.
