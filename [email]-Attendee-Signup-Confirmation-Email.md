@@ -8,8 +8,6 @@ Congratulations, you are now registered for ClojureBridge Berlin! The workshop t
 
 Unfortunately places are limited so we can't yet guarantee you a spot. We will get back to you once registration closes (29th May).
 
-If you're eager to get started you can already try Clojure in your browser: http://landofquil.we-do-fp.berlin/introclojure.html
-
 Best,
 ClojureBridge Berlin Team 
 
