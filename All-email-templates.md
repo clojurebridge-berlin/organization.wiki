@@ -30,3 +30,6 @@ After event:
 * [[[email] Sponsor Mail Cognitect]]
 * [[[email] Sponsor Mail Twilio]]
 * [[[email] Sponsor Mail - Thank you!]]
+
+### Mailing List
+* [[[email] Announce new workshop on mailing list]]
