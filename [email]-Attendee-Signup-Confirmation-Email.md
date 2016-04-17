@@ -2,6 +2,10 @@
 
 ---
 
+SUBJECT: [ClojureBridge Berlin] Thanks for signing up!
+
+---
+
 Hi {{Your first name}},
 
 Congratulations, you are now registered for ClojureBridge Berlin! The workshop takes place on a Friday evening and Saturday during the day, 17th and 18th of June. Make sure to mark the date in your calendar!
