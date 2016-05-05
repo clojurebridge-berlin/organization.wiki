@@ -45,11 +45,11 @@ The installfest on Friday starts at 18:00 (you can come a little later as well).
 
 The workshop on Saturday runs from 9:00 till about 18:00.
 
-**Location**:<br/
-Microsoft / Wunderlist<br/
-Karl-Liebknecht-Straße 32<br/
-10178 Berlin<br/
-Floor: 6-7 (event will be hosted at floor 6)<br/
+**Location**: <br/>
+Microsoft / Wunderlist <br/>
+Karl-Liebknecht-Straße 32 <br/>
+10178 Berlin <br/>
+Floor: 6-7 (event will be hosted at floor 6) <br/>
 
 **Public transport:** S/U Alexanderplatz
 
