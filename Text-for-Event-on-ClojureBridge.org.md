@@ -1,4 +1,4 @@
-Description
+**[http://clojurebridge-berlin.github.io/](http://clojurebridge-berlin.github.io/)**
 
 **DEUTSCH:**
 
@@ -11,25 +11,27 @@ Für alle anderen Frage, schreibt uns auch gerne: clojurebridge.berlin@gmail.com
 
 Wir sind auch auf Twitter [(@ClojureBridgeDE)](https://twitter.com/ClojureBridgeDE) und Instagram [(clojurebridge_berlin)](https://www.instagram.com/clojurebridge_berlin/).
 
-JETZT ANMELDEN:  {{attendee_link}}
+[JETZT ANMELDEN]({{attendee_link}})
 
-ANMELDEN ALS COACH: {{coach_link}}
+[ANMELDEN ALS COACH]({{coach_link}})
 
 **ENGLISH:**
 
-This 2-day-workshop will be held in Berlin, Germany, on {{date_en}}, and is intended for those with no to some programming experience. We will use Clojure, a modern programming language, to introduce you to fundamental programming concepts and build a sample app using Clojure. 
+This free 2-day programming workshop will be held in Berlin, Germany, on {{date_en}}, and is intended for women✳ with little or no programming experience. We will use Clojure, a modern programming language, to introduce you to fundamental programming concepts and build a sample app using Clojure. 
 
-We'll meet up Friday late afternoon to install all of the software you need, and then spend Saturday learning and writing code. You will learn and practice in small groups of 2 to 4 attendees each. To register, you must identify as a woman. Men, you are welcome to come if you find a woman who wants to learn Clojure who will register and bring you as a guest.
+✳ We are offing this workshop to help make the Clojure community more accessible to a diverse range of participants. As such, registration is open to people who identify as a woman or have a nonbinary gender identity.
 
-Each participant needs to bring their own computer with a fairly recent operating system (Mac, Linux or Windows). If you have questions about your hardware or you don’t have a laptop, don’t hesitate to send an e-mail to the organizers before the event!
+We'll meet up Friday late afternoon to install all of the software you need, and then spend Saturday learning and writing code. You will learn and practice in small groups of 2 to 4 attendees each.
+
+Each participant should bring their own laptop with a fairly recent operating system (Mac, Linux or Windows). If you have questions about your hardware or you don’t have a laptop, then get in touch with the organizers before the event!
 
 Mail us for questions: clojurebridge.berlin@gmail.com
 
 You can also find us on Twitter [(@ClojureBridgeDE)](https://twitter.com/ClojureBridgeDE) and Instagram [(clojurebridge_berlin)](https://www.instagram.com/clojurebridge_berlin/).
 
-APPLY NOW :  {{attendee_link}}
+[APPLY NOW]({{attendee_link}})
 
-APPLY TO COACH: {{coach_link}}
+[APPLY TO COACH]({{coach_link}})
 
 ----
 
@@ -43,12 +45,13 @@ The installfest on Friday starts at 18:00 (you can come a little later as well).
 
 The workshop on Saturday runs from 9:00 till about 18:00.
 
-Location:
-Microsoft / Wunderlist
-Karl-Liebknecht-Straße 32
-10178 Berlin
-Floor: 6-7 (event will be hosted at floor 6)
-Public transport: S/U Alexanderplatz
+**Location**:<br/
+Microsoft / Wunderlist<br/
+Karl-Liebknecht-Straße 32<br/
+10178 Berlin<br/
+Floor: 6-7 (event will be hosted at floor 6)<br/
+
+**Public transport:** S/U Alexanderplatz
 
 We plan to have about 30 learners and 15 coaches. 
 
