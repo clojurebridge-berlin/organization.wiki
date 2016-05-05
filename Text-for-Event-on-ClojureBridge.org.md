@@ -50,8 +50,6 @@ Karl-Liebknecht-Straße 32
 Floor: 6-7 (event will be hosted at floor 6)
 Public transport: S/U Alexanderplatz
 
-The core organizers Github accounts: 
-
 We plan to have about 30 learners and 15 coaches. 
 
 **Code of Conduct**
