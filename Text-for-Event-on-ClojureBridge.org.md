@@ -25,7 +25,7 @@ APPLY NOW :  **[INSERT FORM LINK]**
 Additional Info You Should Know
 
 Location:
-6 Wunderkinder GmbH
+Microsoft / Wunderlist
 Karl-Liebknecht-Straße 32
 10178 Berlin
 Floor: 6-7 (event will be hosted at floor 6)
