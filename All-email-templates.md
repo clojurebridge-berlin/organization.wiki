@@ -5,6 +5,9 @@ Sponsor and coach mails as well as reachout mails to English speaking groups are
 :warning: Be careful when copying and pasting. Some mails may contain old dates, names, locations. Please check twice. Thanks :raising_hand: 
 
 ### Attendees
+Reachout Mails:
+* [[[email] Reachout Freie Universität Asta]]
+
 Before event:
 * [[[email] Reachout Mail ClojureVerse]]
 * [[[email] Reachout Mail RubyMonstas]]
