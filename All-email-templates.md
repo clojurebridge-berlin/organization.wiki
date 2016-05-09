@@ -7,10 +7,10 @@ Sponsor and coach mails as well as reachout mails to English speaking groups are
 ### Attendees
 Reachout Mails:
 * [[[email] Reachout Freie Universität Asta]]
-
-Before event:
 * [[[email] Reachout Mail ClojureVerse]]
 * [[[email] Reachout Mail RubyMonstas]]
+
+Before event:
 * [[[email] Attendee Signup Confirmation Email]]
 * [[[email] Selected Attendees]]
 * [[[email] Waitinglist Attendees]]
