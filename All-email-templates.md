@@ -9,6 +9,7 @@ Reachout Mails:
 * [[[email] Reachout Freie Universität Asta]]
 * [[[email] Reachout Mail ClojureVerse]]
 * [[[email] Reachout Mail RubyMonstas]]
+* [[[email] Reachout Mail reflect-info]]
 
 Before event:
 * [[[email] Attendee Signup Confirmation Email]]
