@@ -4,7 +4,7 @@
 ---
 > Not sent yet, check https://github.com/clojurebridge-berlin/organization/issues/81 for it and please put comment there for changes until sending
 
-Hallo liebe leute!
+Hallo liebe Leute!
 
 Wir würden euch gerne zu unserem kostenlosen Programmier-Workshop für Frauen* einladen. Dieser Workshop heißt ClojureBridge und richtet sich an komplette Anfängerinnen. Wir werden mit der Programmiersprache Clojure arbeiten, die ihr nutzen könnt, um fast alles in der digitalen Welt zu realisieren. Das Ziel ist es, dass ihr bis zum Ende des Tages animierte Grafiken erstellen könnt.
 
