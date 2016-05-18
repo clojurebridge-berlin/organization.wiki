@@ -12,7 +12,7 @@ Der Workshop wird Freitag (Abend), den 17 Juni und am Samstag, den 18 Juni 2016 
 
 Der Workshop ist komplett kostenlos, und veganes Frühstück, Mittagsessen und alkoholfreie Getränke werden gestellt.
 
-Jetzt hier anmelden: **[Sign Up Link]**
+Jetzt hier anmelden: **[Sign Up Link]**  
 Mehr Informationen: https://clojurebridge-berlin.github.io/
 
 
@@ -26,5 +26,5 @@ The event will be on Friday 17th June in the evening and Saturday 18th June for 
 
 The workshop is entirely free of charge, and a vegan breakfast and lunch will be provided along with soft drinks.
 
-Sign up now: **[Sign Up link]**
+Sign up now: **[Sign Up link]**  
 More information: https://clojurebridge-berlin.github.io/
