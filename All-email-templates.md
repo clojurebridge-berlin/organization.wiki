@@ -30,6 +30,7 @@ After event:
 * [[[email] To all attendees who canceled]]
 
 ### Coaches
+* [[[email] Reminder to previous coaches]]
 * [[[email] Coach Signup Confirmation Email]]
 * [[[email] Coaches Training Reminder]]
 
