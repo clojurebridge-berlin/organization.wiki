@@ -4,6 +4,10 @@ Sponsor and coach mails as well as reachout mails to English speaking groups are
 
 :warning: Be careful when copying and pasting. Some mails may contain old dates, names, locations. Please check twice. Thanks :raising_hand: 
 
+### Filling in the gaps
+
+Use placeholders in templates like this: {{workshop_date}}, then you can use https://wiki-templator.herokuapp.com/ to easily fill them in.
+
 ### Attendees
 Reachout Mails:
 * [[[email] Reachout Freie Universität Asta]]
