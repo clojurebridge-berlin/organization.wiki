@@ -4,7 +4,7 @@ Next month, on {{workshop_date}} we are holding our third ClojureBridge workshop
 
 You can find the link to sign up on our web site: http://clojurebridge-berlin.github.io/
 
-Coaches training is on {{coaches_training_date}}. If you've attended it before it's not strictly necessary to be there, but we still recommended it. You get to meet your fellow coaches, and we'll make sure there's excellent food.
+Coaches training is on {{coaches_training_date}}. If you've attended it before it's not strictly necessary to be there, but we still recommended it. You get to meet your fellow coaches, and we'll make sure there's excellent food. We'll cut the material a bit so it won't get too late.
 
 If you have any questions or feedback don't hesitate to contact {{clojurebridge_email_address}}.
 
