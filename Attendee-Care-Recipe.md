@@ -1,6 +1,6 @@
 # Attendee care recipe
 
-`This is our recepe to attendee care. The tasks can be split. Different people can take over parts.`
+`This is our recipe to attendee care. The tasks can be split. Different people can take over parts.`
 
 **Selection:**
 
