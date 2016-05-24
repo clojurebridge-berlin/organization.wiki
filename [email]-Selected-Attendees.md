@@ -1,5 +1,7 @@
 [◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
 
+:memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
+
 ---
 
 **Subject line:** ClojureBridge Workshop in Berlin - You are on board! Du bist dabei!  
@@ -10,11 +12,11 @@ Please respond to this email ASAP confirming or declining, just a simple “I’
 
 Hello and welcome aboard!  
 You’re one of the chosen ones to participate in our ClojureBridge workshop! We unfortunately had to select attendees due to the high amount of signups and limited space.
-We would like to know upfront whether you’re still able to make it on the **[Date]** and **[Date]**. If you can’t come, we would like to give somebody else the chance, so please respond before  **[Date]** !
+We would like to know upfront whether you’re still able to make it on the {{Workshop date|17 & 18 June}}. If you can’t come, we would like to give somebody else the chance, so please respond before {{Response deadline date}} !
 
 If you are going to attend we will send you another mail with more details.
 
-> Optional: information about Euroclojure grants
+{{Extra|> Optional: information about Euroclojure grants}}
 
 ClojureBridge Berlin Team
 
@@ -25,12 +27,12 @@ Wichtig: Bitte antworte so schnell wie möglich auf diese Mail. Ein einfaches "I
 
 Willkommen an Board!
 Du wurdest zur Teilnahme am ClojureBridge Workshop ausgewählt! Aufgrund der großen Nachfrage mussten wir die Teilnehmerinnen zufällig auswählen.
-Wir würden jetzt gerne wissen, ob du immer noch kommen kannst, am **[Date]** und **[Date]**.
-Wir bitten dich, uns deine Teilnahme oder Absage bis **[Date]** zu bestätigen. Sodass wir auch anderen, die auf der Warteliste stehen, eine Chance geben können.
+Wir würden jetzt gerne wissen, ob du immer noch kommen kannst, am {{Workshop date DE}}.
+Wir bitten dich, uns deine Teilnahme oder Absage bis {{Deadline date DE}} zu bestätigen. Sodass wir auch anderen, die auf der Warteliste stehen, eine Chance geben können.
 
 Wenn du dabei bist, schicken wir dir bald eine Mail mit mehr Details zum Event.
 
-> Optional: Information über Euroclosure Stipendien
+{{Extra|> Optional: Information über Euroclosure Stipendien}}
 
 Vielen Dank und bis bald!
 
