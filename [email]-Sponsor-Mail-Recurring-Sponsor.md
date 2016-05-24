@@ -1,6 +1,6 @@
 [◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
 
-[test](https://wiki-templator.herokuapp.com/fill-in)
+:memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
 
 --- 
 
