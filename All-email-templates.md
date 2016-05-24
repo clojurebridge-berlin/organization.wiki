@@ -35,7 +35,7 @@ After event:
 * [[[email] Coaches Training Reminder]]
 
 ### Sponsors
-* [[[email] Sponsor Mail InnoQ]]
+* [[[email] Sponsor Mail Recurring Sponsor]] Good for sponsors who sponsored last time.
 * [[[email] Sponsor Mail Cognitect]]
 * [[[email] Sponsor Mail Twilio]]
 * [[[email] Sponsor Mail - Thank you!]]
