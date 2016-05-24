@@ -32,7 +32,7 @@ Wir bitten dich, uns deine Teilnahme oder Absage bis {{Deadline date DE}} zu bes
 
 Wenn du dabei bist, schicken wir dir bald eine Mail mit mehr Details zum Event.
 
-{{Extra|> Optional: Information über Euroclosure Stipendien}}
+{{Extra DE|> Optional: Information über Euroclosure Stipendien}}
 
 Vielen Dank und bis bald!
 
