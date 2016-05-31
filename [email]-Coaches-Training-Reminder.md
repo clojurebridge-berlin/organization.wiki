@@ -13,7 +13,7 @@ you on board!
 As mentioned on the sign up form, we will have a "coaches training" evening,
 next week {{date|Thursday 9 June}}, at {{host_company|Wunderlist}} at 19:00. There will be food!
 
-** Please RSVP to both the Coaches Training and the Workshop. People are counting on you, we need to know you'll be there. **
+**Please RSVP to both the Coaches Training and the Workshop. People are counting on you, we need to know you'll be there.**
 
 We do this Coaches event to
 
