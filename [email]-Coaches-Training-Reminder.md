@@ -15,6 +15,8 @@ next week {{date|Thursday 9 June}}, at {{host_company|Wunderlist}} at 19:00. The
 
 **Please RSVP to both the Coaches Training and the Workshop. People are counting on you, we need to know you'll be there.**
 
+To RSVP just reply to this email.
+
 We do this Coaches event to
 
 * go over what it means to be a good teacher and to be sensitive to the students' needs
