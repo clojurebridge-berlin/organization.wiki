@@ -24,7 +24,9 @@ ClojureBridge Berlin team
 Hallo hallo,
 
 es sieht so aus als ob du dich nicht rechtzeitig gemeldet hast um zu bestätigen, dass du am Workshop teilnimmst.
-Weil wir noch sehr viele Bewerberinnen auf der Warteliste haben, die auch unbedingt teilnehmen wollen, haben wir deinen Platz an eine von ihnen weitergegeben.
+Weil wir noch sehr viele Bewerberinnen auf der Warteliste haben, die auch unbedingt teilnehmen wollen, haben wir deinen Platz an eine von ihnen weitergegeben. Es tut uns sehr Leid, wenn du teilnehmen wolltest und es nur nicht geschafft hast dich rechtzeitig zu melden - wir haben leider dreimal so viele Bewerberinnen wie Plätze für diesen Workshop, daher wollen wir allen eine faire Chance geben.
+
+Wenn du über unsere zukünftigen Workshops und unsere wöchentliche Lerngruppe informiert werden willst, dann melde sich bei unserem Newsletter an: Der ist auf unserer Homepage zu finden http://clojurebridge-berlin.github.io/
 
 Wir hoffen du verstehst das und vielleicht sehen wir uns beim nächsten mal!
 
