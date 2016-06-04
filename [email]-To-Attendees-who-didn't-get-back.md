@@ -8,10 +8,12 @@
 
 Hello there,
 
-looks like you didn't get back to us in time to verify you're still coming to the workshop.
-Since we have a lot more applicants eager to join on the waitinglist, we passed on your spot to one of them.
+Unfortunately you didn't get back to us in time to verify you're still coming to the workshop.
+Since we have a lot more applicants eager to join on the waiting list, we passed on your spot to one of them. Our apologies if you were hoping to attend and just didn't get back in time — unfortunately for every place we have 3 people applying, so we want to give everyone a fair shot. 
 
-We hope you understand this and maybe see you next time!
+If you want to hear more for the next workshop, or to find out information for our weekly beginner learners group, then perhaps consider signing up to our mailing list: you can find information on our homepage at http://clojurebridge-berlin.github.io/ 
+
+We hope you understand this and hopefully see you next time!
 
 ClojureBridge Berlin team
 
