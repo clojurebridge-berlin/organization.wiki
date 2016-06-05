@@ -1,3 +1,13 @@
+[◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
+
+:memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
+
+----
+
+Subject:
+
+----
+
 Dear friend of ClojureBridge Berlin,
 
 Next month, on {{workshop_date}} we are holding our third ClojureBridge workshop. We already had a great amount of learners sign up, but not that many coaches. Since you coached in the past, perhaps you could help us out again?
