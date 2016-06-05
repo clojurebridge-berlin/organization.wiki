@@ -33,6 +33,8 @@ After event:
 * [[[email] Reminder to previous coaches]]
 * [[[email] Coach Signup Confirmation Email]]
 * [[[email] Coaches Training Reminder]]
+* [[[email] Coaches who didn't RSVP — Women]]
+* [[[email] Coaches who didn't RSVP]]
 
 ### Sponsors
 * [[[email] Sponsor Mail Recurring Sponsor]] Good for sponsors who sponsored last time.
