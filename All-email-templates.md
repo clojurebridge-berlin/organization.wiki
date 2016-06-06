@@ -35,6 +35,7 @@ After event:
 * [[[email] Coaches Training Reminder]]
 * [[[email] Coaches who didn't RSVP — Women]]
 * [[[email] Coaches who didn't RSVP]]
+* [[[email] Coaches who don't have to come]]
 
 ### Sponsors
 * [[[email] Sponsor Mail Recurring Sponsor]] Good for sponsors who sponsored last time.
