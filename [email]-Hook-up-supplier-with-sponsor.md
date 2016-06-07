@@ -6,9 +6,9 @@ This is for cases where a supplier invoices a sponsor directly, instead of going
 
 ----
 
-TO: Sponsor contact
-CC: Supplier ; ClojureBridge Berlin
-SUBJECT: ClojureBridge Berlin Sponsoring
+TO: Sponsor contact<br>
+CC: Supplier ; ClojureBridge Berlin<br>
+SUBJECT: ClojureBridge Berlin Sponsoring<br>
 
 ----
 
