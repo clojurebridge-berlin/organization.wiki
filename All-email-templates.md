@@ -37,6 +37,7 @@ After event:
 * [[[email] Coaches who didn't RSVP]]
 * [[[email] Coaches who don't have to come]]
 * [[[email] Coaches who can't make it to the coaches trainig]]
+* [[[email] Hook up supplier with sponsor]]
 
 ### Sponsors
 * [[[email] Sponsor Mail Recurring Sponsor]] Good for sponsors who sponsored last time.
