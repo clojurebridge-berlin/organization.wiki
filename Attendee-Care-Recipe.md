@@ -40,6 +40,6 @@ Copy it completely and work in the copy.
 
 **After the event:**
 
-14. Send a [feedback/wrap-up mail](https://github.com/clojurebridge-berlin/organization/wiki/[email]-Roundup-email-attendees) after the event including the information about learning groups and meetups. ⚠️  **This template really needs an update and needs to be shortened.
+14. Send a [feedback/wrap-up mail](https://github.com/clojurebridge-berlin/organization/wiki/[email]-Roundup-email-attendees) after the event including the information about learning groups and meetups. ⚠️  **This template really needs an update and needs to be shortened.**
 
 15. Report feedback back to the other organizers in the next organizer meeting.
