@@ -18,15 +18,15 @@ Copy it completely and work in the copy.
 
 5. Check the mails frequently. Whenever you hear back from the invited people update their status to either `accepted` or `declined`.
 
-6. If a person declines [invite another random person who wasn't selected](https://github.com/clojurebridge-berlin/organization/blob/master/email_templates/all_mails_to_attendees.md#inviting-from-waiting-list). Also for them set a deadline for 3 - 4 days.
+6. If a person declines [invite another random person who wasn't selected](https://github.com/clojurebridge-berlin/organization/wiki/[email]-Invite-from-Waitinglist-Attendees). Also for them set a deadline for 3 - 4 days.
 
-7. If somebody doesn't get back to any deadline you can send them [a mail](https://github.com/clojurebridge-berlin/organization/blob/master/email_templates/all_mails_to_attendees.md#to-applicants-who-didnt-get-back) that we gave their spot to the next person.
+7. If somebody doesn't get back to any deadline you can send them [a mail](https://github.com/clojurebridge-berlin/organization/wiki/[email]-To-Attendees-who-didn't-get-back) that we gave their spot to the next person.
 
 **Shortly before the event:**
 
 8. When you gathered all the information who attends start to match the groups. It's important to match for language and experience. *We do have attendees who can't speak English. Please consider this carefully.* Also it makes sense to match people who don't want to be photographed.
 
-9. 5 Days before the event: Send another [mail with details about the event](https://github.com/clojurebridge-berlin/organization/blob/master/email_templates/all_mails_to_attendees.md#mail-3---information-before-the-event).
+9. 5 Days before the event: Send another [mail with details about the event](https://github.com/clojurebridge-berlin/organization/wiki/[email]-Information-before-the-event).
 
 10. Before the event: prepare name tags with name and photo preference badge.
 
@@ -40,6 +40,6 @@ Copy it completely and work in the copy.
 
 **After the event:**
 
-14. Send a [feedback/wrap-up mail](https://github.com/clojurebridge-berlin/organization/blob/master/email_templates/all_mails_to_attendees.md#mail-4---feedback-and-wrapup) after the event including the information about learning groups and meetups.
+14. Send a [feedback/wrap-up mail](https://github.com/clojurebridge-berlin/organization/wiki/[email]-Roundup-email-attendees) after the event including the information about learning groups and meetups. ⚠️  **This template really needs an update and needs to be shortened.
 
 15. Report feedback back to the other organizers in the next organizer meeting.
