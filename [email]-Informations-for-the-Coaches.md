@@ -14,7 +14,7 @@ Attached you find a picture of the venue entrance. There should be someone there
 
 Here are a few things to keep in mind:
 
-* At Friday's InstallFest we start with an opening presentation, then make sure everyone has NightCode up and running. We'll have free vegan/vegetarian food and drinks available.
+* At Friday's InstallFest we start with an opening presentation around 18:30, then make sure everyone has NightCode up and running. We'll have free vegan/vegetarian food and drinks available.
 
 * Some breakfast snacks and vegan/vegetarian lunch are provided on Saturday.
 If you'd like to bring your own food, you're welcome to do so.
