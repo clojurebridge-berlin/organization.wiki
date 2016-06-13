@@ -5,9 +5,9 @@ We are so excited to see you at the ClojureBridge workshop this Friday and Satur
 As mentioned at the coaches training, Friday's InstallFest is optional for coaches. Please be on time on Saturday.
 
 The location is:  
-Wunderlist/Microsoft
-Karl-Liebknechtstraße 32
-Berlin
+Wunderlist/Microsoft<br>
+Karl-Liebknechtstraße 32<br>
+Berlin<br>
 Nearest U-bahn: Alexanderplatz.
 
 Attached you find a picture of the venue entrance. There should be someone there to let you in, if not you will find  a phone number on the door so you can call us.  
