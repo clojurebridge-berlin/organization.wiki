@@ -24,12 +24,18 @@ Please let us know if you can't attend this workshop, so we can offer your spot 
 We'll be installing all the necessary software on your laptop so you'll be ready to go Saturday morning.
 And it'll be fun, we promise. You'll get to meet the other workshop participants and coaches.
 We'll have free vegan/vegetarian food and drinks available.
+*Note*: If you don’t have a Laptop for the event, please let us know as soon as possible, so we can arrange something.
 
 * Some breakfast snacks and vegan/vegetarian lunch are provided on Saturday.
 If you'd like to bring your own food, you're welcome to do so.
 We'll have a fridge, dishes & eating utensils on hand.
 
 * We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3 !
+
+* If you need help with childcare during the event, please email us.
+
+* Unfortunately the venue itself does not have accessible bathrooms, but we have access to the ones in the hotel next door  
+
 
 In the meantime, if you have any questions, please contact us at clojurebridge.berlin@gmail.com
 
@@ -58,10 +64,15 @@ Hier sind noch ein paar Hinweise:
 * Das InstallFest am Freitag ist verpflichtend. Wir werden die Software installieren, die wir brauchen.
 Es ist auch eine gute Gelegenheit andere Teilnehmerinnen und Coaches kennenzulernen.
 Es wird veganes und vegetarisches Essen und Getränke geben!!
+*Wichtig*: Wenn du keinen Laptop für den Workshop hast, sag uns sobald wie möglich bescheid, damit wir etwas arrangieren können.
 
 * Auch am Samstag gibt es veganes und vegetarisches Mittagessen sowie ein paar Snacks zum Frühstück und natürlich Getränke.
 
 * Dank unserer Sponsoren sind alle Getränke und Speisen sowie der gesamte Workshop kostenlos!  <3
+
+* Falls du Unterstützung mit Kinderbetreuung während des Workshops brauchst, schreib uns eine Email.
+
+* Leider hat unser Veranstaltungsort keine barrierefreien Toiletten, aber wir haben Zugang zu denen des Hotels.
 
 Falls ihr Fragen habt, schreibt uns gerne eine Mail an: clojurebridge.berlin@gmail.com
 
