@@ -1,6 +1,6 @@
 Dear ClojureBridge coaches,  
 
-We are so excited to see you at the ClojureBridge workshop {{date|this Friday and Saturday}}*. We start Friday at 18.00 and Saturday at 9:00.  
+We are so excited to see you at the ClojureBridge workshop this Friday and Saturday. We start Friday at 18.00 and Saturday at 9:00.  
 
 As mentioned at the coaches training, Friday's InstallFest is optional for coaches. Please be on time on Saturday.
 
