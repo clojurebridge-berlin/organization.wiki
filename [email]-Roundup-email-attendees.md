@@ -28,7 +28,7 @@ your ClojureBridge Berlin-Team.
 Hallo,
 
 wir möchten uns bei Dir für deine Teilnahme am ClojureBridge-Workshop bedanken. 
-Wir hoffen, du hattet genauso viel Spaß wie wir! 
+Wir hoffen, du hattest genauso viel Spaß wie wir! 
 
 **Feedback** Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: {{feedback-form}}
 
