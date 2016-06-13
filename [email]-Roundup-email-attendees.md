@@ -8,7 +8,7 @@
 
 Hello!
 
-First of all we want to thank all of you for joining last weekend's
+First of all, we want to thank all of you for joining last weekend's
 ClojureBridge workshop!  We hope you had a lot of fun learning new
 things and helping others doing so. We certainly did.
 
@@ -16,10 +16,9 @@ things and helping others doing so. We certainly did.
 
 **Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this online tutorial to you: http://www.braveclojure.com/introduction
 
-**Join a project group.** Our learning group happens every Wednesday night at 7pm at Red Pineapple Media, Adalbertstraße 8.  
+**Join a project group.** Our learning group happens every Wednesday night at 7pm at Red Pineapple Media, Adalbertstraße 8, Hinterhof 2. Stock.  
 
-If you have questions of any kind, just reply to this email.
-Anyways we're already looking forward to seeing you again.
+If you have questions of any kind, just reply to this email. We're already looking forward to seeing you again.
 
 Best wishes, 
 your ClojureBridge Berlin-Team.
@@ -28,19 +27,14 @@ your ClojureBridge Berlin-Team.
 
 Hallo,
 
-zuallererst wollen wir uns bei Euch allen für euer Kommen bedanken.
-Wir hoffen, ihr hattet genauso viel Spaß wie wir 
-dabei neue Sachen zu lernen und andere dabei zu unterstützen. 
+wir möchten uns bei Dir für deine Teilnahme am ClojureBridge-Workshop bedanken. 
+Wir hoffen, du hattet genauso viel Spaß wie wir! 
 
-Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: {{feedback-form}}
+**Feedback** Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: {{feedback-form}}
 
-Wie Andrei in seinem Vortrag erwähnt hat, würden wir euch sehr gern
-weiterhin beim Lernen unterstützen. Dafür gibt es einige Optionen:
+**Weiterlernen - Online-Tutorial.** Wenn "Clojure for the Brave and True" ist sehr empfehlenswert: http://www.braveclojure.com/
 
-**Selbstständig.** Das öffentlich verfügbare Buch "Clojure for the Brave and True" ist sehr empfehlenswert: http://www.braveclojure.com/
-
-**Tritt einer Projekt Gruppe bei.** Projekt Gruppen treffen sich alle ein oder zwei Wochen und lernen neue Sachen während sie gemeinsam an selbst gewählten Projekten arbeiten.
-ClojureBridge Berlin selbst ist ein Projekt einer solchen Projekt Gruppe: [CLJ Art Collective <3](https://cljart.github.io/).
+**Tritt einer Projekt Gruppe bei.** Projektgruppen treffen sich alle ein oder zwei Wochen und lernen neue Sachen während sie gemeinsam an selbst gewählten Projekten arbeiten. Unsere Clojure-Gruppe trifft sich jeden Mittwoch, 19Uhr bei Red Pineapple Media (Hinterhof, 2. Stock). 
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
