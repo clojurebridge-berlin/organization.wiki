@@ -13,12 +13,12 @@ We'll also be having our weekly learner group, of which we'll be putting details
 
 However, don't give up hope — there are some similar workshops and initiatives to us out there that we can highly recommend:
 
-    https://djangogirls.org/berlin/ <- Similar workshop for Python [*in August with sign-ups now*]
-    http://www.opentechschool.org/berlin/ <- set of weekly learner groups for anyone in Kotti
-    https://rorganize.it/ <- a site for finding project groups
-    http://railsgirlsberlin.de/start/ <-Similar workshop for Ruby on Rails with more details of next workshop TBA
-    http://nodeschool.io/berlin/ <- Meet once a month for Node.JS (Javascript)
-    http://berlin.pyladies.com/ <- Meet once a month for the programming language Python
+* https://djangogirls.org/berlin/ <- Similar workshop for Python [*in August with sign-ups now*]
+* http://www.opentechschool.org/berlin/ <- set of weekly learner groups for anyone in Kotti
+* https://rorganize.it/ <- a site for finding project groups
+* http://railsgirlsberlin.de/start/ <-Similar workshop for Ruby on Rails with more details of next workshop TBA
+* http://nodeschool.io/berlin/ <- Meet once a month for Node.JS (Javascript)
+* http://berlin.pyladies.com/ <- Meet once a month for the programming language Python
 
 
 Good luck!
