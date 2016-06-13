@@ -1,6 +1,6 @@
 Dear ClojureBridge coaches,  
 
-We are so excited to see you at the ClojureBridge workshop this Friday and Saturday. We start Friday at 18.00 and Saturday at 9:00.  
+We are so excited to see you at the ClojureBridge workshop this Friday and Saturday. We start Friday at 18:00 and Saturday at 9:00.  
 
 As mentioned at the coaches training, Friday's InstallFest is optional for coaches. Please be on time on Saturday.
 
@@ -20,19 +20,18 @@ Here are a few things to keep in mind:
 If you'd like to bring your own food, you're welcome to do so.
 We'll have a fridge, dishes & eating utensils on hand.
 
-* We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3 !. 
-
 * Afterparty will be at Volksbar (Rosa-Luxemburgplatz). Please remind your students to join!
+
+* We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3 !. 
 
 These links might come in handy:
 
-Nightcode Editor - https://sekao.net/nightcode/
+- Nightcode Editor - https://sekao.net/nightcode/
+- ClojureBridge Curriculum - http://clojurebridge-berlin.github.io/curriculum/#/ 
+- ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
+- Slides from the Coaches Training - https://clojurebridge-berlin.github.io/coaches_training.deck.html
 
-Slides from the Coaches Training - https://clojurebridge-berlin.github.io/coaches_training.deck.html
-
-Curriculum - http://clojurebridge-berlin.github.io/curriculum/#/ 
-
-Coaches Guide - http://clojurebridge.github.io/community-docs/index.html
+Finally we can recommend this great guide on being a good coach, in case you want to dig a bit deeper: http://coaching.rubymonstas.org/
 
 In the meantime, if you have any questions, please contact us at clojurebridge.berlin@gmail.com
 
