@@ -14,22 +14,21 @@ things and helping others doing so. We certainly did.
 
 We would love to hear your opinion. Please give us feedback: {{INSERT FORM}}
 
-If you want to keep learning we're excited
-to support you. There are a couple of options here:
-
-**On your own.** If you want to study on your own and have a good reference we can recommend this book to you: http://www.braveclojure.com/
+If you want to study on your own and have a good reference we can recommend this book to you: http://www.braveclojure.com/
 
 **Join a project group.** Project groups get together every one or two
 weeks and work on fun projects while learning new things.
+
 ClojureBridge Berlin itself has been a project of such project
-group: the [CLJ Art Collective <3](https://cljart.github.io/). If you're interesetd in joining a
-project group Andrei set up [a form to gather interest](https://docs.google.com/forms/d/1SKgmm7f59unYFb4vNhJVRAcvUG7IpolUR9C8jRdDaw4/viewform).
+group: the [CLJ Art Collective <3](https://cljart.github.io/). 
+
+Wednesday project group
 
 If you have questions of any kind, just reply to this email.
 Anyways we're already looking forward to seeing you again.
 
-Best wishes, your Organizers-Team.
-(Arne, Bettina, Jelle, Malwine, Martin, Nicola)
+Best wishes, 
+your ClojureBridge Berlin-Team.
 
 ----
 
@@ -48,11 +47,11 @@ weiterhin beim Lernen unterstützen. Dafür gibt es einige Optionen:
 
 **Tritt einer Projekt Gruppe bei.** Projekt Gruppen treffen sich alle ein oder zwei Wochen und lernen neue Sachen während sie gemeinsam an selbst gewählten Projekten arbeiten.
 ClojureBridge Berlin selbst ist ein Projekt einer solchen Projekt Gruppe: [CLJ Art Collective <3](https://cljart.github.io/).
-Wenn du interessiert daran bist einer Projekt Gruppe beizutreten, fülle einfach [das Formular aus, das Andrei erstellt hat](https://docs.google.com/forms/d/1SKgmm7f59unYFb4vNhJVRAcvUG7IpolUR9C8jRdDaw4/viewform).
 
+Mittwochs Gruppe
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
 
-Liebe Grüße, euer Organisatoren-Team.
-(Arne, Bettina, Jelle, Malwine, Martin, Nicola)
+Liebe Grüße, 
+euer ClojureBridge Berlin-Team.
