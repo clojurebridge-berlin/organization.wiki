@@ -1,16 +1,17 @@
 Hi everyone,
 
 thank you for being a coach! 
-Here is a list of links, you might find useful: 
 
-https://sekao.net/nightcode/
+Here is a list of links, that might be useful before and during the workshop: 
 
-https://clojurebridge-berlin.github.io/coaches_training.deck.html
+Nightcode Editor - https://sekao.net/nightcode/
 
-http://clojurebridge-berlin.github.io/curriculum/#/
+Slides from the Coaches Training - https://clojurebridge-berlin.github.io/coaches_training.deck.html
 
-http://clojurebridge.github.io/community-docs/index.html
+Curriculum - http://clojurebridge-berlin.github.io/curriculum/#/ 
 
-Quil Inspiration - http://landofquil.we-do-fp.berlin/
+Coaches Guide - http://clojurebridge.github.io/community-docs/index.html
+
+Land of Quil - http://landofquil.we-do-fp.berlin/
 
 Thanks a lot from the whole team!
