@@ -8,14 +8,11 @@
 
 Hello!
 
-First of all we want to thank all of you for joining last weekends
+First of all we want to thank all of you for joining last weekend's
 ClojureBridge workshop!  We hope you had a lot of fun learning new
 things and helping others doing so. We certainly did.
 
-This was the first time we organized a ClojureBridge workshop in
-Berlin but hopefully not the last. To make future events even more
-awesome **we would love to hear your opinion** and gather feedback for
-the event. We created [a short survey]**[INSERT FORM]** for that.
+We would love to hear your opinion. Please give us feedback: {{INSERT FORM}}
 
 As Andrei said in his talk, if you want to keep learning we're excited
 to support you. There are a couple of options here:
@@ -60,10 +57,7 @@ zuallererst wollen wir uns bei Euch allen für euer Kommen bedanken.
 Wir hoffen, ihr hattet genauso viel Spaß wie wir 
 dabei neue Sachen zu lernen und andere dabei zu unterstützen. 
 
-Der Workshop am letzten Wochenende war der erste ClojureBridge Workshop
-in Berlin überhaupt. Wir hoffen, dass es noch viele Weitere geben wird
-und würden daher gern deine Meinung und Ideen hören, wie wir den nächsten Workshop noch besser machen können.
-Dafür haben wir [einen kleinen Fragebogen erstellt]**[INSERT FORM]**.
+Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: {{feedback-form}}
 
 Wie Andrei in seinem Vortrag erwähnt hat, würden wir euch sehr gern
 weiterhin beim Lernen unterstützen. Dafür gibt es einige Optionen:
