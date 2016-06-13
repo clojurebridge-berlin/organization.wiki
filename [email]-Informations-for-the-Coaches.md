@@ -1,8 +1,30 @@
-Hi everyone,
+Dear ClojureBridge coaches,  
 
-thank you for being a coach! 
+We are so excited to see you at the ClojureBridge workshop {{date|this Friday and Saturday}}*. We start Friday at 18.00 and Saturday at 9:00.  
 
-Here is a list of links, that might be useful before and during the workshop: 
+As mentioned at the coaches training, Friday's InstallFest is optional for coaches. Please be on time on Saturday.
+
+The location is:  
+Wunderlist/Microsoft
+Karl-Liebknechtstraße 32
+Berlin
+Nearest U-bahn: Alexanderplatz.
+
+Attached you find a picture of the venue entrance. There should be someone there to let you in, if not you will find  a phone number on the door so you can call us.  
+
+Here are a few things to keep in mind:
+
+* At Friday's InstallFest we start with an opening presentation, then make sure everyone has NightCode up and running. We'll have free vegan/vegetarian food and drinks available.
+
+* Some breakfast snacks and vegan/vegetarian lunch are provided on Saturday.
+If you'd like to bring your own food, you're welcome to do so.
+We'll have a fridge, dishes & eating utensils on hand.
+
+* We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3 !. 
+
+* Afterparty will be at Volksbar (Rosa-Luxemburgplatz). Please remind your students to join!
+
+These links might come in handy:
 
 Nightcode Editor - https://sekao.net/nightcode/
 
@@ -12,6 +34,8 @@ Curriculum - http://clojurebridge-berlin.github.io/curriculum/#/
 
 Coaches Guide - http://clojurebridge.github.io/community-docs/index.html
 
-Land of Quil - http://landofquil.we-do-fp.berlin/
+In the meantime, if you have any questions, please contact us at clojurebridge.berlin@gmail.com
+
+Looking forward to the workshop!
 
 Thanks a lot from the whole team!
