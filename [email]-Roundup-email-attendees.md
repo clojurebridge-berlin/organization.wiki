@@ -6,7 +6,7 @@
 
 > **Subject line:** ClojureBridge berlin - feedback survey and learning groups  
 
-Dear attendees of last weekends ClojureBridge workshop,
+Hello!
 
 First of all we want to thank all of you for joining last weekends
 ClojureBridge workshop!  We hope you had a lot of fun learning new
@@ -54,7 +54,7 @@ Best wishes, your Organizers-Team.
 
 ----
 
-LiebeTeilnehmerinnen und Teilnehmer des ClojureBridge Workshops,
+Hallo,
 
 zuallererst wollen wir uns bei Euch allen für euer Kommen bedanken.
 Wir hoffen, ihr hattet genauso viel Spaß wie wir 
