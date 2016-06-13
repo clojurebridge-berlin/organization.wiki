@@ -34,7 +34,7 @@ Wir hoffen, du hattest genauso viel Spaß wie wir!
 
 **Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes Online-Tutorial: http://www.braveclojure.com/introduction
 
-**Tritt einer Projekt Gruppe bei.** Projektgruppen treffen sich alle ein oder zwei Wochen und lernen gemeinsam während sie an selbst gewählten Projekten arbeiten. Unsere Clojure-Gruppe trifft sich jeden Mittwoch, 19Uhr bei Red Pineapple Media (Hinterhof, 2. Stock). 
+**Tritt einer Projekt Gruppe bei.** Projektgruppen treffen sich alle ein oder zwei Wochen und lernen gemeinsam, während sie an selbst gewählten Projekten arbeiten. Unsere Clojure-Gruppe trifft sich jeden Mittwoch, 19Uhr bei Red Pineapple Media (Hinterhof, 2. Stock). 
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
