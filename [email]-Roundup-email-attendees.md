@@ -32,7 +32,7 @@ Wir hoffen, du hattet genauso viel Spaß wie wir!
 
 **Feedback** Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: {{feedback-form}}
 
-**Weiterlernen - Online-Tutorial.** Wenn "Clojure for the Brave and True" ist sehr empfehlenswert: http://www.braveclojure.com/
+**Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes Online-Tutorial: http://www.braveclojure.com/introduction
 
 **Tritt einer Projekt Gruppe bei.** Projektgruppen treffen sich alle ein oder zwei Wochen und lernen neue Sachen während sie gemeinsam an selbst gewählten Projekten arbeiten. Unsere Clojure-Gruppe trifft sich jeden Mittwoch, 19Uhr bei Red Pineapple Media (Hinterhof, 2. Stock). 
 
