@@ -23,7 +23,7 @@ Please let us know if you can't attend this workshop, so we can offer your spot 
 * Attendance at the Friday night InstallFest is mandatory.
 We'll be installing all the necessary software on your laptop so you'll be ready to go Saturday morning.
 And it'll be fun, we promise. You'll get to meet the other workshop participants and coaches.
-We'll have free vegan/vegetarian pizza and drinks available.
+We'll have free vegan/vegetarian food and drinks available.
 
 * Some breakfast snacks and vegan/vegetarian lunch are provided on Saturday.
 If you'd like to bring your own food, you're welcome to do so.
@@ -57,7 +57,7 @@ Hier sind noch ein paar Hinweise:
 
 * Das InstallFest am Freitag ist verpflichtend. Wir werden die Software installieren, die wir brauchen.
 Es ist auch eine gute Gelegenheit andere Teilnehmerinnen und Coaches kennenzulernen.
-Es wird vegane und vegetarische Pizza und Getränke geben!!
+Es wird veganes und vegetarisches Essen und Getränke geben!!
 
 * Auch am Samstag gibt es veganes und vegetarisches Mittagessen sowie ein paar Snacks zum Frühstück und natürlich Getränke.
 
