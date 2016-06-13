@@ -12,17 +12,11 @@ First of all we want to thank all of you for joining last weekend's
 ClojureBridge workshop!  We hope you had a lot of fun learning new
 things and helping others doing so. We certainly did.
 
-We would love to hear your opinion. Please give us feedback: {{INSERT FORM}}
+**Feedback** We would love to hear your opinion. Please give us feedback: {{INSERT FORM}}
 
-If you want to study on your own and have a good reference we can recommend this book to you: http://www.braveclojure.com/
+**Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this online tutorial to you: http://www.braveclojure.com/introduction
 
-**Join a project group.** Project groups get together every one or two
-weeks and work on fun projects while learning new things.
-
-ClojureBridge Berlin itself has been a project of such project
-group: the [CLJ Art Collective <3](https://cljart.github.io/). 
-
-Wednesday project group
+**Join a project group.** Our learning group happens every Wednesday night at 7pm at Red Pineapple Media, Adalbertstraße 8.  
 
 If you have questions of any kind, just reply to this email.
 Anyways we're already looking forward to seeing you again.
@@ -47,8 +41,6 @@ weiterhin beim Lernen unterstützen. Dafür gibt es einige Optionen:
 
 **Tritt einer Projekt Gruppe bei.** Projekt Gruppen treffen sich alle ein oder zwei Wochen und lernen neue Sachen während sie gemeinsam an selbst gewählten Projekten arbeiten.
 ClojureBridge Berlin selbst ist ein Projekt einer solchen Projekt Gruppe: [CLJ Art Collective <3](https://cljart.github.io/).
-
-Mittwochs Gruppe
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
