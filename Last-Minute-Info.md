@@ -12,4 +12,4 @@ You can download NightCode at [http://jelle.io/nightcode](http://jelle.io/nightc
 
 Make sure it runs, create a graphics project, and run that as well, you should get a small window with a grey circle.
 
-Es gibt auch einen [Installations-Guide auf Deutsch](https://github.com/clojurebridge-berlin/organization/blob/master/InstalliereNightcodeDE.pdf).
+🇩🇪 Es gibt auch einen [Installations-Guide auf Deutsch](https://github.com/clojurebridge-berlin/organization/blob/master/InstalliereNightcodeDE.pdf).
