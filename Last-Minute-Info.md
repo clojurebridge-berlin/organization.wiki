@@ -8,8 +8,10 @@ Address: Karl-Liebknechtstraße 32
 
 A coach will help you get set up, you get a gold star when your laptop is ready.
 
-You can download NightCode at [http://jelle.io/nightcode](http://jelle.io/nightcode).
-
-Make sure it runs, create a graphics project, and run that as well, you should get a small window with a grey circle.
+- You can download NightCode at [http://jelle.io/nightcode](http://jelle.io/nightcode).
+- Double click the downloaded file.
+- **Or** run the jar-File from command line with `java -jar nightcode-1.3.2-SNAPSHOT-standalone-07AgHUvqwD.jar`
+- (You might need to install Java, try without first.)
+- Create a **new project**, name it “clojurebridge”, select **Graphics** and press “Run with REPL”
 
 🇩🇪 Es gibt auch einen [Installations-Guide auf Deutsch](https://github.com/clojurebridge-berlin/organization/blob/master/InstalliereNightcodeDE.pdf).
