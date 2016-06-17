@@ -2,6 +2,8 @@ Friday 17.06
 
 We start at 18:00. There will be food.
 
+At 18:30 there will be a presentation to welcome you. (auch auf Deutsch!) 
+
 Address: Karl-Liebknechtstraße 32
 
 ## InstallFest
