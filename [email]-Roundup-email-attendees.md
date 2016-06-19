@@ -6,13 +6,13 @@
 
 Hello!
 
-First of all, we want to thank all of you for joining this weekend's
-ClojureBridge workshop!  We hope you had a lot of fun learning new
-things and helping others doing so. We certainly did.
+First of all, we want to thank all of you for joining this weekend's ClojureBridge workshop!  
+We hope you had a lot of fun learning new things and helping others doing so.  
+We certainly did.
 
 **Feedback** We would love to hear your opinion. Please give us feedback: http://bit.do/clojurebridge-feedback
 
-**Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this online tutorial to you: http://www.braveclojure.com/introduction
+**Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this free online tutorial to you: http://www.braveclojure.com/introduction
 
 **Join a project group.** Our learning group happens every Wednesday night at 7pm at Red Pineapple Media, Adalbertstraße 8, Hinterhof 2. Stock.  
 
