@@ -14,9 +14,10 @@ We certainly did.
 
 **Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this free online tutorial to you: http://www.braveclojure.com/introduction
 
-**Join a project group.** Our learning group happens every Wednesday night at 7pm at Red Pineapple Media, Adalbertstraße 8, Hinterhof 2. Stock.  
+**Join a project group.** Our learning group happens every Wednesday night at 7pm at Red Pineapple Media, Adalbertstraße 8, Hinterhof, 2nd Floor.  
 
-If you have questions of any kind, just reply to this email. We're already looking forward to seeing you again.
+If you have questions of any kind, just reply to this email.  
+We're already looking forward to seeing you again.
 
 Best wishes, 
 your ClojureBridge Berlin-Team.
@@ -30,9 +31,9 @@ Wir hoffen, du hattest genauso viel Spaß wie wir!
 
 **Feedback** Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: http://bit.do/clojurebridge-feedback
 
-**Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes Online-Tutorial: http://www.braveclojure.com/introduction
+**Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes, kostenloses Online-Tutorial: http://www.braveclojure.com/introduction
 
-**Tritt einer Projekt Gruppe bei.** Projektgruppen treffen sich alle ein oder zwei Wochen und lernen gemeinsam, während sie an selbst gewählten Projekten arbeiten. Unsere Clojure-Gruppe trifft sich jeden Mittwoch, 19Uhr bei Red Pineapple Media (Hinterhof, 2. Stock). 
+**Tritt unserer Lern-Gruppe bei.** Wir treffen uns jeden Mittwoch, 19Uhr bei Red Pineapple Media (Hinterhof, 2. Stock). 
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
