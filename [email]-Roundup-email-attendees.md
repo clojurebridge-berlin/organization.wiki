@@ -6,7 +6,7 @@
 
 Hello!
 
-First of all, we want to thank all of you for joining last weekend's
+First of all, we want to thank all of you for joining yesterdays's
 ClojureBridge workshop!  We hope you had a lot of fun learning new
 things and helping others doing so. We certainly did.
 
