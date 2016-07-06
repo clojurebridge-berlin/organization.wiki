@@ -33,7 +33,7 @@ available at the venue. Please bring a pdf version or mail it to me.
 Just because Murphy's law.
 
 Date:
-- All lightning talks are on June 18. Check in will around 9. Further
+- All lightning talks are on {{date}}. Check in will around {{time}}. Further
 information to be announced.
 - {{First speaker}} speaks right in the morning after the introduction.
 - All other talks will be given after lunchtime. Around 2 pm.
