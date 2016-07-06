@@ -29,6 +29,8 @@ After event:
 * [[[email] Project group invitation]]
 * [[[email] To all attendees who canceled]]
 
+### Speakers
+* [[[email] Speakers Preparation]]
 ### Coaches
 * [[[email] Reminder to previous coaches]]
 * [[[email] Coach Signup Confirmation Email]]
