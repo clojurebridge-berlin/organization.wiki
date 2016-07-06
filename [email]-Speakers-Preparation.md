@@ -2,6 +2,8 @@
 
 :memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
 
+⚠️ Please update this for a better briefing and assign a mentor.
+
 ---
 
 Dear {{name}}!
