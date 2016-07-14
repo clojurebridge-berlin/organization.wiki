@@ -1,4 +1,4 @@
-Hello newly-born clojure programmers, 
+Hello newly-born clojure programmers, ---- (deutsche version weiter unten!) ----
 
 It's been a few weeks since our workshop, I hope you've had some time to digest the knowledge and maybe try out some Clojure and Quil programming since. We have some updates and freebies for you that I wanted to tell you about today. 
 
@@ -34,3 +34,36 @@ PS: Please do not share these vouchers with anyone.
 
 ---------------------------
 
+Hallo liebe frischgebackene Clojure-Programmierinnen, 
+
+Seit unserem Workshop sind nun ein paar Wochen vergangen. Ich hoffe, ihr hattet inzwischen Zeit die gelernten Dinge zu verdauen und vielleicht auch noch mal mit Clojure und Quil zu spielen. 
+Heute schreibe ich, da wir noch ein paar Updates und *Geschenke* für Euch haben!
+
+## Newsletter
+
+Zuallerst ein Wort von uns: dies wird die letzte Email sein, die du von unserem Team erhältst. Wenn du weiterhin Updates von unserem Team, den Workshops, der Lerngruppe und Clojure-bezogenen Themen bekommen möchtest, trage dich bitte auf http://clojurebridge-berlin.github.io in unseren Newsletter ein. 
+
+## Lerngruppe
+
+Unsere Lerngruppe trifft sich wie gehabt jeden Mittwoch 7 Uhr. Wir würden uns sehr freuen, ein paar Gesichter vom Workshop wiederzusehen! Im Moment treffen wir uns bei Fy, Glogauer Str. 5, Hinterhof rechts, 4.OG. Jedoch ändert sich die Location auch gelegentlich - wenn du nicht sicher bist, schreibe uns doch einfach vorher eine Email und frage nach. Du kannst jederzeit beitreten und bist auch gern in 2 Monaten willkommen, wenn du vom Programmieren erstmal eine kleine Sommerpause brauchst. 
+
+## EuroClojure
+
+EuroClojure ist die europäische Clojure-Konferenz - ein Ort wo Clojure-ProgrammiererInnen (so wie du!) von ganz Europa zusammenkommen um sich zu treffen, zusammen zu hacken, zu lernen und zu lehren. Als ClojureBridge-Alumna hast du Anrecht auf ein kostenloses Ticket zu dieser Konferenz. Finde den Voucher hier XXXXX oder kontaktiere uns noch mal für mehr Informationen. 
+
+## Lambda Island (Clojure-Videos)
+
+Lambda Island is eine Reihe an tollen Clojure und ClojureScript Lern-Videos, kreiert und geschrieben von unserem Co-Organisator Arne. Freundlicherweise stellt er für euch die Lambda-Island Materialien *kostenlos* zur Verfügung. Zugang dazu findet ihr hier: XXXX 
+
+## Purely Functional 
+
+Purely Functional ist eine andere exzellente Resource für Video-Tutorials in Clojure und ClojureScript. Sie haben viele Episoden zu verschiedenen Themen der Programmierung mit Clojure. Den Voucher für kostenlosen Zugang - wieder exklusiv für ClojureBridge-Abgänger zur Verfügung gestellt - findest du hier: XXXXX 
+
+Glückwunsch, Du hast dich durch diese ganze SEHR LANGE Email durchgewuselt! 
+ 
+Danke noch einmal, dass Du mit uns auf diese Clojure-Abenteuer gegangen bist. 
+
+Bleib in Verbindung, 
+Dein ClojureBridge Team
+
+PS: Bitte teile die Gutscheine nicht mit anderen Menschen. 
