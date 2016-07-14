@@ -47,6 +47,7 @@ After event:
 * [[[email] Sponsor Mail Cognitect]]
 * [[[email] Sponsor Mail Twilio]]
 * [[[email] Sponsor Mail - Thank you!]]
+* [[[email] Sponsor Email Thank You (Version 2)]]
 
 ### Mailing List
 * [[[email] Announce new workshop on mailing list]]
