@@ -45,7 +45,7 @@ Zuallerst ein Wort von uns: dies wird die letzte Email sein, die du von unserem 
 
 ## Lerngruppe
 
-Unsere Lerngruppe trifft sich wie gehabt jeden Mittwoch 7 Uhr. Wir würden uns sehr freuen, ein paar Gesichter vom Workshop wiederzusehen! Im Moment treffen wir uns bei Fy, Glogauer Str. 5, Hinterhof rechts, 4.OG. Jedoch ändert sich die Location auch gelegentlich - wenn du nicht sicher bist, schreibe uns doch einfach vorher eine Email und frage nach. Du kannst jederzeit beitreten und bist auch gern in 2 Monaten willkommen, wenn du vom Programmieren erstmal eine kleine Sommerpause brauchst. 
+Unsere Lerngruppe trifft sich wie gehabt jeden Mittwoch 19 Uhr. Wir würden uns sehr freuen, ein paar Gesichter vom Workshop wiederzusehen! Im Moment treffen wir uns bei Fy, Glogauer Str. 5, Hinterhof rechts, 4.OG. Jedoch ändert sich die Location auch gelegentlich - wenn du nicht sicher bist, schreibe uns doch einfach vorher eine Email und frage nach. Du kannst jederzeit beitreten und bist auch gern in 2 Monaten willkommen, wenn du vom Programmieren erstmal eine kleine Sommerpause brauchst. 
 
 ## EuroClojure
 
