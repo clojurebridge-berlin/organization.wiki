@@ -8,7 +8,7 @@ First things first: this will be the last email from us - to stay in touch with 
 
 ## Learning group 
 
-Our learner's group continues to meet every week Wednesdays at 7pm. At the moment, we meet at Fy, Glogauer Str. 5, Hinterhof rechts, 4.OG. If you want to join but aren't sure, you're always welcome to shoot us an email on a Wednesday and let us know you're coming. 
+Our learner's group continues to meet every week Wednesdays at 7pm. At the moment, we meet at Fy, Glogauer Str. 5, Hinterhof rechts, 4.OG. If you want to join but aren't sure where we meet that day, just shoot us an email on a Wednesday and let us know you're coming. We also accept new learners any time - so still drop by in 2 months if you need a little summer break from programming. 
 
 ## Euro Clojure
 
