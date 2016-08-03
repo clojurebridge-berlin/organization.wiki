@@ -19,7 +19,8 @@ However, don't give up hope — there are some similar workshops and initiatives
 * http://railsgirlsberlin.de/start/ <-Similar workshop for Ruby on Rails with more details of next workshop TBA
 * http://nodeschool.io/berlin/ <- Meet once a month for Node.JS (Javascript)
 * http://berlin.pyladies.com/ <- Meet once a month for the programming language Python
-
+* https://www.meetup.com/Women-Who-Go-Berlin/ 
+* https://codebar.io/berlin
 
 Good luck!
 
