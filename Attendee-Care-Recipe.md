@@ -1,6 +1,6 @@
 # Attendee care recipe
 
-`This is our recipe to attendee care. The tasks can be split. Different people can take over parts.`
+`This is our recipe to attendee care. The tasks can be split. Different people can take over parts. 4 people teaming up in groups of 2 has been very successful. We created a slack secret group to coordinate quick communication when needed.`
 
 **Selection:**
 
