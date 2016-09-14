@@ -8,6 +8,10 @@ Sponsor and coach mails as well as reachout mails to English speaking groups are
 
 Use placeholders in templates like this: {{workshop_date}}, then you can use https://wiki-templator.herokuapp.com/ to easily fill them in.
 
+### Stock replies
+
+* [[[email] People asking to sign up before registration opens]]
+
 ### Attendees
 Reachout Mails:
 * [[[email] Reachout Freie Universität Asta]]
