@@ -19,9 +19,9 @@ Organizing an event like ClojureBridge is 90% communication. We use different ch
 
 **[[Github issues|https://github.com/clojurebridge-berlin/organization/issues]]** are used both as a **forum, and as a logbook** by the core team. We open a thread for each major topic like sponsoring, attendee care, venue, and use those to keep track of progress.
 
-For individual **todos** we have a **[[Trello Board|https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos]]**. Whenever you have an hour you can go there and see what needs doing.
+We now trying out the new **[[GitHub Projects Feature|https://github.com/clojurebridge-berlin/organization/wiki]]** over the previous, oft neglected Trello board. This means we are still using the issues as before, but we need more actionable issues as well. Not all issues will go into the project — we are still trying out how this will work.
 
-**Daily banter** happens in the **[[Slack channel|https://clojuredojo.slack.com/messages/clojurebridge-orga/team/]]**. Keep in mind that not everyone will see what you post in Slack, and eventually your posts will disappear or at least become hard to find. **Make sure anything of importance also ends up in the wiki or in the Github issues.**
+**Daily banter** happens in the **[[Slack channel|https://clojuredojo.slack.com/messages/clojurebridge-orga/team/]]**. Keep in mind that not everyone will see what you post in Slack, and eventually your posts will disappear or at least become hard to find. **Make sure anything of importance also ends up in the wiki or in the Github issues.** (If you do not have access yet, please contact Jelle, Franka, or Ben, who have invite rights.)
 
 ## Teams
 
@@ -35,7 +35,7 @@ Do the planning, organizing, finances, arrange the venue, catering, deal with at
 * Get notifications from the Github issues to stay in the loop
 * Get access to the Google account (forms, sheets, drive, email)
 * Should set up email forwarding from the Gmail account to their own email
-* Maintain the current list of Todos in Trello
+* Maintain the GitHub Project board
 
 Recommended
 
