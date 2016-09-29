@@ -11,6 +11,10 @@ We are currently planning the [[November 2016 Workshop|https://github.com/clojur
 * [[Attendee Care Recipe]]
 * [[Text for event on ClojureBridge.org]]
 
+## Checklists
+
+* [[Creating a New Sign-up Form]]
+
 ## Communication
 
 Organizing an event like ClojureBridge is 90% communication. We use different channels for different reasons, so it's important to know what goes where.
