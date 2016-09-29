@@ -8,4 +8,4 @@
 1. Configure the notifiction
   - ✔ email respondents
   - which question asks for their email? > "email
-  - subject + body as found [[[email] Attendee Signup Confirmation Email]
+  - subject + body as found [[[email] Attendee Signup Confirmation Email]]
