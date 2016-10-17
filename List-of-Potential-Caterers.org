@@ -1,0 +1,7 @@
+| name               | url                                                          | email                         | phone number                          | notes                                     |
+|--------------------+--------------------------------------------------------------+-------------------------------+---------------------------------------+-------------------------------------------|
+| noTiers            | http://notiers.de/                                           | anfrage@notiers.de            | unknown                               |                                           |
+| Sfizy Veg          | http://sfizyveg.de/catering                                  | info@sfizyveg.de              | 0157 37541073                         | website suggests email is better          |
+| Knofi              | http://knofi.de/berlin-partyservice/                         | mail@knofi.de                 | 030 6945807                           | prefer calling                            |
+| Bleibtreu Catering | http://www.bleibtreu-catering.de/catering2/                  | booking@bleibtreu-catering.de | 030 88708560                          | prefer calling                            |
+| Miriam Lappenberg  | https://www.facebook.com/Federica-Kreuzberg-196516887157791/ |                               | Tel. 030 61209643, Mob. 0157 30102948 | catered the first workshop, we were happy |
