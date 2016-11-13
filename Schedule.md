@@ -10,6 +10,7 @@ All workshops follow a more or less similar schedule:
 `09:30 – 09:45` Welcome Talk  
 `09:45 – 10:15` Intro to Clojure  
 `10:15 – 13:00` Coding in Groups  
+`12:30 - 13:00` [Food arrives + preparation]
 `13:00 – 14:00` Lunch  
 `14:00 – 14:30` Lightning Talks  
 `14:30 – 17:00` Coding in Groups  
