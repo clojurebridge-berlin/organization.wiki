@@ -1,5 +1,3 @@
-#Schedule
-
 All workshops follow a more or less similar schedule:
 
 ##Friday
