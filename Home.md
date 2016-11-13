@@ -10,6 +10,7 @@ We are currently planning the [[November 2016 Workshop|https://github.com/clojur
 * [[Tasks and roles]]
 * [[Attendee Care Recipe]]
 * [[Text for event on ClojureBridge.org]]
+* [[Schedule]]
 
 ## Checklists
 
