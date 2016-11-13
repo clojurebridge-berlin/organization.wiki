@@ -16,4 +16,4 @@ All workshops follow a more or less similar schedule:
 `14:00 – 14:30` Lightning Talks  
 `14:30 – 17:00` Coding in Groups  
 `17:00 – 17:30` Demo of Code  
-`18:00 Official End of the Workshop - Time to socialize  
+`18:00`         Official End of the Workshop - Time to socialize  
