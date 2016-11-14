@@ -10,6 +10,8 @@ Dear {{name}},
 
 I wanted to send you some information regarding your talk at ClojureBridge Berlin. We're very much looking forward to having you speak. 
 
+- Firstly: please fill out this speaker registration form by the end of this week: {{link}}.
+
 - The talk should be 5 minutes.
 
 - You can choose to give your talk in EN or DE. I would propose the
@@ -25,23 +27,21 @@ following languages for you: {{language}}
 
 I think that could be interesting to people.
 
-- Please send us the full title of your talk as soon as possible, at the latest by Friday 25th. 
-
 - You can bring your own computer to present or use one of ours. WIFI, HDMI and Thunderbold adapters will be available at the venue. Please do bring a pdf version or email it to me - just in case.
 
 Date:
 - All lightning talks are on {{date}}. 
 - Check in will be around {{time}}.
-- We provide lunch for you before your talk. 
+- We provide a vegan buffet lunch for you before your talk. (And coffee, should you want it!)
 - The lightning talks take place after the talk. We will have 4-5 lightning talks.
-- After the talk, we start with coaching again. If you're not participating in the workshop as attendee or coach, 
+- After the talk, we start with coaching again. If you're not participating in the workshop as attendee or coach, you may hang around a bit but we expect you to leave before our closing demos. These are for attendees & coaches only. 
 
 Location:
 {{address}}
 
 There is a sign on the door with a phone number. If no-one is at the door when you arrive, please give us a call and someone will pick you up downstairs. 
 
-If you have further questions please let me know.
+If you have further questions please let me know. 
 
-See you soon!
+See you soon & looking forward to your talk ❤️
 
