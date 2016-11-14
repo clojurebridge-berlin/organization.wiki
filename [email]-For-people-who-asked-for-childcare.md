@@ -8,7 +8,7 @@ SUBJECT: [ClojureBridge Berlin] Info needed for childcare
 
 ---
 
-*ENGLISH VERSION*
+**ENGLISH VERSION**
 
 Hi {{Your first name}},
 
@@ -23,6 +23,6 @@ The ClojureBridge Team
 
 ---
 
-*GERMAN VERSION*
+**GERMAN VERSION**
 
 ...
