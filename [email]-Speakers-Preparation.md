@@ -22,11 +22,12 @@ following languages for you: {{language}}
 - Perhaps you can introduce yourself with 2 questions:
    - what made you interested in technology/ why are you interested in it?
    - what are you doing/working as today? 
+
 I think that could be interesting to people.
 
 - Please send us the full title of your talk as soon as possible, at the latest by Friday 25th. 
 
-- You can bring your computer. WIFI, HDMI and Thunderbold adapters will be available at the venue. Please do bring a pdf version or email it to me - just in case.
+- You can bring your own computer to present or use one of ours. WIFI, HDMI and Thunderbold adapters will be available at the venue. Please do bring a pdf version or email it to me - just in case.
 
 Date:
 - All lightning talks are on {{date}}. 
