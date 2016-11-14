@@ -33,7 +33,7 @@ Date:
 - All lightning talks are on {{date}}. 
 - Check in will be around {{time}}.
 - We provide a vegan buffet lunch for you before your talk. (And coffee, should you want it!)
-- The lightning talks take place after the talk. We will have 4-5 lightning talks.
+- The lightning talks take place after lunch, approximately around 2pm. We will have 4-5 lightning talks.
 - After the talk, we start with coaching again. If you're not participating in the workshop as attendee or coach, you may hang around a bit but we expect you to leave before our closing demos. These are for attendees & coaches only. 
 
 Location:
