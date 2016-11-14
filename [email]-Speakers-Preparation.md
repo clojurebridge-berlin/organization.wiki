@@ -21,6 +21,8 @@ following languages for you: {{language}}
 
 - Note please that our attendees are women and non-binary people, and the coaches and speakers are people of various genders. Therefore, please refrain from addressing your audience with gender-specific terms ("hello ladies", "welcome guys", etc). Better are expressions like "hi folks", "hello clojure-learners", "hi all" etc. 
 
+- Be mindful of your audience. Most of our attendees are people who have never programmed before or only a very small bit. Try not to assume technical knowledge, and explain any technical terms if you must use them. 
+
 - Perhaps you can introduce yourself with 2 questions:
    - what made you interested in technology/ why are you interested in it?
    - what are you doing/working as today? 
