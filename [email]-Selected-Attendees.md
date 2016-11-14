@@ -12,7 +12,7 @@ Please respond to this email ASAP confirming or declining, just a simple “I’
 
 Hello and welcome aboard!  
 You’re one of the chosen ones to participate in our ClojureBridge workshop! We unfortunately had to select attendees due to the high amount of signups and limited space.
-We would like to know upfront whether you’re still able to make it on the {{Workshop date|17 & 18 June}}. If you can’t come, we would like to give somebody else the chance, so please respond before {{Response deadline date}} !
+We would like to know upfront whether you’re still able to make it on the {{Workshop date|17 & 18 June}}. If you can’t come, we would like to give somebody else the chance, so please respond before the end of {{Response deadline date}} !
 
 If you are going to attend we will send you another mail with more details.
 
