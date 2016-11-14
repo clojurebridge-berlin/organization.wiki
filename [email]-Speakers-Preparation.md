@@ -22,21 +22,23 @@ following languages for you: {{language}}
 - Perhaps you can introduce yourself with 2 questions:
    - what made you interested in technology/ why are you interested in it?
    - what are you doing/working as today? 
-
 I think that could be interesting to people.
+
+- Please send us the full title of your talk as soon as possible, at the latest by Friday 25th. 
 
 - You can bring your computer. WIFI, HDMI and Thunderbold adapters will be available at the venue. Please do bring a pdf version or email it to me - just in case.
 
 Date:
-- All lightning talks are on {{date}}. Check in will be around {{time}}. Further
-information to be announced.
-- {{First speaker}} speaks right in the morning after the introduction.
+- All lightning talks are on {{date}}. 
+- Check in will be around {{time}}.
 - We provide lunch for you before your talk. 
 - The lightning talks take place after the talk. We will have 4-5 lightning talks.
-- After the talk, we start with coaching again. 
+- After the talk, we start with coaching again. If you're not participating in the workshop as attendee or coach, 
 
 Location:
 {{address}}
+
+There is a sign on the door with a phone number. If no-one is at the door when you arrive, please give us a call and someone will pick you up downstairs. 
 
 If you have further questions please let me know.
 
