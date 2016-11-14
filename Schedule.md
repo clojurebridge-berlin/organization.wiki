@@ -2,7 +2,7 @@ All workshops follow a more or less similar schedule:
 
 ##Friday
 
-`17:00 - 20:00` Installfest and Pizza
+`18:00 - 20:00` Installfest and Pizza
 
 ## Saturday
 
