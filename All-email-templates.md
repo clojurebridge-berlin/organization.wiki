@@ -23,7 +23,7 @@ Before event:
 * [[[email] Attendee Signup Confirmation Email]]
 * [[[email] Selected Attendees]]
 * [[[email] Waitinglist Attendees]]
-* [[[email] Invited Reminder Attendees]]
+* [[[email] Invitation Reminder Attendees]]
 * [[[email] Invite from Waitinglist Attendees]]
 * [[[email] To Attendees who didn't get back]]
 * [[[email] For people who asked for childcare]]
