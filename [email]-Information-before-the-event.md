@@ -1,7 +1,8 @@
 [◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
 
----
+:memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
 
+---
 > **Subject line:** Important Information for the ClojureBridge Berlin Workshop! - Wichtige Informationen!
 
 **ENGLISH VERSION**
