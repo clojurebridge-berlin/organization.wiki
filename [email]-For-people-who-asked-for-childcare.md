@@ -32,18 +32,17 @@ Hi {{Your first name}},
 Es freut uns sehr, dass du beim ClojureBridge Workshop dabei bist. Wir sind schon sehr aufgeregt und hoffen, dass du es auch bist!
 
 Du hast bei deiner Anmeldung erwähnt, dass du gerne unsere Kinderbetreuungin Anspruch nehmen möchtest. 
-Die Kinderbetreuungwird von Goodhands.eu angeboten. 
+Die Kinderbetreuung wird von Goodhands.eu angeboten. 
 Sie haben Erfahrung mit professioneller Kinderbetreuung bei ähnlichen Veanstaltungen. 
 Sie bringen auch Spielzeuge mit, 
 damit die Kinder eine Beschäftigung haben und die Kinder sind während der Veranstaltung durch sie versichert.
 
 Die Kinderbetreuung wird in unseren Veranstaltungräumen angeboten, in einem separaten Raum. 
-Die Kinder können dann die selben Verpflegungsangebote (Frühstück, Mittag) geniessen, wie Ihre Eltern, die am Workshop teilnehmen.
-Es wird Brötchen, Aufstriche und ein veganes Buffet geben. 
+Die Kinder können dann die selben Verpflegungsangebote (Frühstück, Mittag) geniessen, wie Ihre Eltern, die am Workshop teilnehmen. Es wird Brötchen, Aufstriche und ein veganes Buffet geben. 
 Falls dein Kind sehr, sehr jung ist oder Ernährungsbesonderheiten hat, dann möchten wir dich bitten deinem Kind genug Essen mitzubringen.
 
 Bitte teile uns mit, wie viele Kinder du mitbringst, wie alt sie sind und weitere Informationen, die für die Betreuenden wichtig sein könnten.
-Z.B. ob dein Kind zu einer bestimmten Zeit Mittagsschlaf hällt.
+Z.B. ob dein Kind zu einer bestimmten Zeit Mittagsschlaf hält.
 Wir werden diese Informationen an Goodhands.eu weiterleiten, damit sie dein Kind/deine Kinder adequat betreuen könnnen.
 
 Vielen Dank und bis ganz bald!
