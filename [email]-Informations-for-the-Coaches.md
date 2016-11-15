@@ -5,9 +5,9 @@ We are so excited to see you at the ClojureBridge workshop this Friday and Satur
 As mentioned at the coaches training, Friday's InstallFest is optional for coaches. Please be on time on Saturday.
 
 The location is:  
-Wunderlist/Microsoft<br>
-Karl-Liebknechtstraße 32<br>
-Berlin<br>
+Microsoft    
+Karl-Liebknechtstraße 32    
+Berlin    
 Nearest U-bahn: Alexanderplatz.
 
 You'll find a picture of the venue entrance attached. There should be someone there to let you in, if not, you will find  a phone number on the door so you can still get in.  
@@ -24,12 +24,14 @@ We'll have a fridge, dishes & eating utensils on hand.
 
 * We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3 !. 
 
-These links might come in handy:
+If you did not make it to the Coaches training, please review the slides here: 
+- https://clojurebridge-berlin.org/coaches_training.deck.html  
+
+Also see these resources: 
 
 - Nightcode Editor - https://github.com/oakes/Nightcode/releases/tag/2.0.4
 - ClojureBridge Curriculum - http://clojurebridge-berlin.org/curriculum/#/ 
 - ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
-- Slides from the Coaches Training - https://clojurebridge-berlin.org/coaches_training.deck.html
 
 Finally we can recommend this great guide on being a good coach in case you want to dig a bit deeper: http://coaching.rubymonstas.org/
 
