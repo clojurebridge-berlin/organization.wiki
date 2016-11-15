@@ -1,5 +1,7 @@
 [◄ Back to all mails](https://github.com/clojurebridge-berlin/organization/wiki/All-email-templates)
 
+:memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
+
 ---
 
 ### Inviting from waiting list
