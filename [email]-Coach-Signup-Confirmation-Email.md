@@ -14,8 +14,8 @@ Thank you for your interest in coaching at ClojureBridge Berlin! It's people lik
 
 Please already mark these days in your calendar
 
-* 17 November : Coaches training
-* 25 November : InstallFest
+* 17 November (evening) : Coaches training
+* 25 November (evening) : InstallFest
 * 26 November : Workshop day
 
 As a development environment students will be using NightCode [1]. We recommend you already install it and try it out at home. 
