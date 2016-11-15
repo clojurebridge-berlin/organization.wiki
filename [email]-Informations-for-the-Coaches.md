@@ -26,10 +26,10 @@ We'll have a fridge, dishes & eating utensils on hand.
 
 These links might come in handy:
 
-- Nightcode Editor - https://sekao.net/nightcode/
-- ClojureBridge Curriculum - http://clojurebridge-berlin.github.io/curriculum/#/ 
+- Nightcode Editor - https://github.com/oakes/Nightcode/releases/tag/2.0.4
+- ClojureBridge Curriculum - http://clojurebridge-berlin.org/curriculum/#/ 
 - ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
-- Slides from the Coaches Training - https://clojurebridge-berlin.github.io/coaches_training.deck.html
+- Slides from the Coaches Training - https://clojurebridge-berlin.org/coaches_training.deck.html
 
 Finally we can recommend this great guide on being a good coach in case you want to dig a bit deeper: http://coaching.rubymonstas.org/
 
