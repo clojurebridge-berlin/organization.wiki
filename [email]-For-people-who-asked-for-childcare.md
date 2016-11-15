@@ -29,21 +29,20 @@ The ClojureBridge Team
 
 Hi {{Your first name}},
 
-Es freut uns sehr, dass du beim ClojureBridge Workshop dabei bist. Wir sind schon sehr aufgeregt und hoffen, dass du es auch bist!
+Es freut uns sehr, dass du beim ClojureBridge Workshop dabei bist. Wir freuen uns schon sehr - du dich hoffentlich auch! 
 
-Du hast bei deiner Anmeldung erwähnt, dass du gerne unsere Kinderbetreuungin Anspruch nehmen möchtest. 
+Du hast bei deiner Anmeldung erwähnt, dass du gerne unsere Kinderbetreuung in Anspruch nehmen möchtest. 
 Die Kinderbetreuung wird von Goodhands.eu angeboten. 
 Sie haben Erfahrung mit professioneller Kinderbetreuung bei ähnlichen Veanstaltungen. 
 Sie bringen auch Spielzeuge mit, 
-damit die Kinder eine Beschäftigung haben und die Kinder sind während der Veranstaltung durch sie versichert.
+damit die Kinder eine Beschäftigung haben. Die Kinder sind während der Veranstaltung durch sie unfallversichert.
 
 Die Kinderbetreuung wird in unseren Veranstaltungräumen angeboten, in einem separaten Raum. 
-Die Kinder können dann die selben Verpflegungsangebote (Frühstück, Mittag) geniessen, wie Ihre Eltern, die am Workshop teilnehmen. Es wird Brötchen, Aufstriche und ein veganes Buffet geben. 
-Falls dein Kind sehr, sehr jung ist oder Ernährungsbesonderheiten hat, dann möchten wir dich bitten deinem Kind genug Essen mitzubringen.
+Die Kinder können dann die selben Verpflegungsangebote (Frühstück, Mittag, Nachmittags) geniessen, wie Ihre Eltern, die am Workshop teilnehmen. Es wird Brötchen, Aufstriche und ein veganes Buffet geben. 
+Falls dein Kind sehr jung ist oder Ernährungsbesonderheiten hat, dann möchten wir dich bitten deinem Kind genug Essen mitzubringen.
 
-Bitte teile uns mit, wie viele Kinder du mitbringst, wie alt sie sind und weitere Informationen, die für die Betreuenden wichtig sein könnten.
-Z.B. ob dein Kind zu einer bestimmten Zeit Mittagsschlaf hält.
-Wir werden diese Informationen an Goodhands.eu weiterleiten, damit sie dein Kind/deine Kinder adequat betreuen könnnen.
+Bitte teile uns mit, wie viele Kinder du mitbringst, wie alt sie sind und weitere Informationen, die für die Betreuenden wichtig sein könnten - z.B. ob dein Kind zu einer bestimmten Zeit Mittagsschlaf hält.
+Wir werden diese Informationen an Goodhands.eu weiterleiten, damit sie dein Kind/deine Kinder adäquat betreuen könnnen.
 
 Vielen Dank und bis ganz bald!
 The ClojureBridge Team
