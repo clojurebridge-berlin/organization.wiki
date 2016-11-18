@@ -11,6 +11,7 @@ Use placeholders in templates like this: {{workshop_date}}, then you can use htt
 ### Stock replies
 
 * [[[email] People asking to sign up before registration opens]]
+* [[email] To attendee wanting to attend after]
 
 ### Attendees
 Reachout Mails:
