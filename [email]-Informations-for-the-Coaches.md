@@ -16,20 +16,21 @@ Here are a few things to keep in mind:
 
 * At Friday's InstallFest we start with an opening presentation around 18:30, then make sure everyone has NightCode up and running. We'll have free vegan/vegetarian food and drinks available.
 
-* Some breakfast snacks and vegan/vegetarian lunch are provided on Saturday.
-If you'd like to bring your own food, you're welcome to do so.
-We'll have a fridge, dishes & eating utensils on hand.
+* Breakfast and a vegan lunch are provided on Saturday.
 
-* The after-party will be at Volksbar (Rosa-Luxemburgplatz). Please remind your students to join!
+* The after-party will be at Volksbar(Rosa-Luxemburgplatz). Please remind your students to join!
 
-* We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3 !. 
+* We can offer food, drinks and the whole workshop for free! Thanks to our awesome sponsors <3!
+
+* We also offer child care at the event. If you are interested in using it, please let us know asap. We will then get in touch with you to discuss the details. 
 
 If you did not make it to the Coaches training, please review the slides here: 
 - https://clojurebridge-berlin.org/coaches_training.deck.html  
 
-Also see these resources: 
-
+It may be helpful to install Nightcode, the editor we use for ClojureBridge. We use version 2.0.4 which you can find here: 
 - Nightcode Editor - https://github.com/oakes/Nightcode/releases/tag/2.0.4
+
+Also see these resources: 
 - ClojureBridge Curriculum - http://clojurebridge-berlin.org/curriculum/#/ 
 - ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
 
