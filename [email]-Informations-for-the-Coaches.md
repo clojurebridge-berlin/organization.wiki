@@ -27,11 +27,15 @@ Here are a few things to keep in mind:
 If you did not make it to the Coaches training, please review the slides here: 
 - https://clojurebridge-berlin.org/coaches_training.deck.html  
 
+Please check out the curriculum you will use at the workshop: 
+- http://clojurebridge-berlin.org/curriculum/#/ 
+
 It may be helpful to install Nightcode, the editor we use for ClojureBridge. We use version 2.0.4 which you can find here: 
 - Nightcode Editor - https://github.com/oakes/Nightcode/releases/tag/2.0.4
 
 Also see these resources: 
-- ClojureBridge Curriculum - http://clojurebridge-berlin.org/curriculum/#/ 
+
+- Quil Library: http://quil.info
 - ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
 
 Finally we can recommend this great guide on being a good coach in case you want to dig a bit deeper: http://coaching.rubymonstas.org/
