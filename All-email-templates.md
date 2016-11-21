@@ -46,7 +46,7 @@ After event:
 * [[[email] Coaches who didn't RSVP]]
 * [[[email] Coaches who don't have to come]]
 * [[[email] Coaches who can't make it to the coaches trainig]]
-* [[[email] Coaches who didn't make it to the coaches training]]
+* [[[email] Coaches who didn't make it to Coaches Training]]
 * [[[email] Hook up supplier with sponsor]]
 
 ### Sponsors
