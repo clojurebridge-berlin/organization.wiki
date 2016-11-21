@@ -18,6 +18,7 @@
 * [ ] print check-in lists for coaches/attendees
 * [ ] prepare a list of who is inside the building for emergency (may be a column in the above)
 * [ ] print code of conduct + guest policy
+* [ ] print out [responding to CoC guidelines](http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Responding_to_reports)
 
 ### Morning of Workshop
 
