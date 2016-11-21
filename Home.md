@@ -17,6 +17,10 @@ We are currently planning the [[November 2016 Workshop|https://github.com/clojur
 * [[Creating a New Sign-up Form]]
 * [[Checklist: Jobs on the Day ✅]]
 
+## Code of Conduct
+
+We follow the [[Berlin code of Conduct|http://berlincodeofconduct.org/]]. Organizers should read up on the [["Responding to Incidents" document from the GeekFeminism wiki|http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Responding_to_reports]]
+
 ## Communication
 
 Organizing an event like ClojureBridge is 90% communication. We use different channels for different reasons, so it's important to know what goes where.
