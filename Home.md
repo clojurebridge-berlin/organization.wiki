@@ -19,7 +19,7 @@ We are currently planning the [[November 2016 Workshop|https://github.com/clojur
 
 ## Code of Conduct
 
-We follow the [[Berlin code of Conduct|http://berlincodeofconduct.org/]]. Organizers should read up on the [["Responding to Incidents" document from the GeekFeminism wiki|http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Responding_to_reports]]
+We follow the [[Berlin code of Conduct|http://berlincodeofconduct.org/]]. Organizers should read up on the [["Responding to Incidents" document|http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Responding_to_reports]] from the GeekFeminism wiki
 
 ## Communication
 
