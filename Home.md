@@ -15,6 +15,7 @@ We are currently planning the [[November 2016 Workshop|https://github.com/clojur
 ## Checklists
 
 * [[Creating a New Sign-up Form]]
+* [[Checklist: Jobs on the Day ✅]]
 
 ## Communication
 
