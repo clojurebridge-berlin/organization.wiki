@@ -27,6 +27,7 @@ Before event:
 * [[[email] Invitation Reminder Attendees]]
 * [[[email] Invite from Waitinglist Attendees]]
 * [[[email] To Attendees who didn't get back]]
+* [[[email] Last Minute Emergency Invite]]
 * [[[email] For people who asked for childcare]]
 * [[[email] Information before the event]]
 
