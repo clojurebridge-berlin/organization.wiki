@@ -16,6 +16,8 @@ We certainly did.
 
 **Join a project group.** Our learning group happens every Wednesday. Find more info here http://clojurebridge-berlin.org/learners-group/. The first one is **this Wednesday** at Soundcloud, 7pm, Rheinsberger Str 76/77. Call +49173-7253057 if you get lost.
 
+**Our speakers** Here you can find an overview of all speakers who gave lightning talks, and a link to their presentation: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
+
 If you have questions of any kind, just reply to this email.  
 We're already looking forward to seeing you again.
 
@@ -34,6 +36,8 @@ Wir hoffen, du hattest sehr viel Spaß dabei Neues zu lernen oder anderen beim L
 **Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes, kostenloses Online-Tutorial: http://www.braveclojure.com/introduction
 
 **Tritt unserer Lern-Gruppe bei.** Wir treffen uns jeden Mittwoch. Finde mehr Infos hier: http://clojurebridge-berlin.org/learners-group/ Die erste Lerngruppe findet diesen Mittwoch, 19 Uhr, bei Soundcloud (Rheinsberger Str 76/77) statt. Ruf +49173-7253057 an, wenn du es nicht findest.
+
+**Unsere Speakerinnen** Hier findest du eine Übersicht aller Speakerinnen, die bei ClojureBridge gesprochen haben, inkl Link zu ihren Präsentationen: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
