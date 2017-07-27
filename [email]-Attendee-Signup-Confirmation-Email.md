@@ -24,7 +24,7 @@ ClojureBridge Berlin Team
 
 Hi {{Your first name}},
 
-Wir haben deine Bewerbung erhalten. Vielen Dank! Der Workshop findet am Freitag, den {{Workshop day DE|17. Juni und Samstag, den 18. Juni}} statt. Bitte merke diese Termine vor!
+Wir haben deine Bewerbung erhalten. Vielen Dank! Der Workshop findet am Freitagabend, {{Workshop day DE|17. Juni und Samstag, den 18. Juni}} statt. Bitte merke diese Termine vor!
 
 Leider gibt es immer mehr Bewerbungen als wir Plätze anbieten können, daher ist dein Platz noch nicht garantiert. Wir melden uns nochmal bei dir nach dem Ende der Anmeldefrist am ({{Day registration closes DE|am 29. Mai}}).
 
