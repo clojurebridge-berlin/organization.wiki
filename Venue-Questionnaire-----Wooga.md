@@ -12,8 +12,6 @@ This is the venue questionaire for the Wooga office in Berlin, our host for Octo
 
     Who will be the company's liaison to contact if any questions/problems arise during the workshop? What is their contact information? During parts of the workshop will they be on-site?
       - security person is present 24/h 
-      - their contact is 01723825168
-      - from Wooga Swantje 017661004065
 
     Which rooms/spaces are available for workshop use?
       - kitchen benches 
