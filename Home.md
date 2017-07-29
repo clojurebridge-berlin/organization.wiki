@@ -63,8 +63,6 @@ The best thing to do is to meet occasionally in small groups to work on stuff to
 
 ### Curriculum Team
 
-The ClojureBridge [[curriculum|https://github.com/clojurebridge/curriculum]] and [[Community docs|https://github.com/ClojureBridge/community-docs]] are always in need of some love and attention. 
+The ClojureBridge Berlin [[curriculum|https://github.com/clojurebridge-berlin/curriculum]] and [[Community docs|https://github.com/clojurebridge-berlin/community-docs]] are always in need of some love and attention. 
 
-In the past we have forked and adapted the curriculum specifically for Berlin. It would be much better if we could improve ClojureBridge for everyone. 
-
-People of this team should sign up to the [[ClojureBridge Curriculum Google Group|https://groups.google.com/forum/#!forum/clojurebridge-curriculum]], and use that and the Github repo to coordinate with other ClojureBridge chapters.
+We have forked and adapted the curriculum specifically for Berlin. The central ClojureBridge curriculum could use love, too. 🤝 People of this team can sign up to the [[ClojureBridge Curriculum Google Group|https://groups.google.com/forum/#!forum/clojurebridge-curriculum]], and use that and the Github repo to coordinate with other ClojureBridge chapters.
