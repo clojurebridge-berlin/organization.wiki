@@ -29,7 +29,7 @@ Organizing an event like ClojureBridge is 90% communication. We use different ch
 
 **[[Github issues|https://github.com/clojurebridge-berlin/organization/issues]]** are used both as a **forum, and as a logbook** by the core team. We open a thread for each major topic like sponsoring, attendee care, venue, and use those to keep track of progress.
 
-We now trying out the new **[[GitHub Projects Feature|https://github.com/clojurebridge-berlin/organization/wiki]]** over the previous, oft neglected Trello board. This means we are still using the issues as before, but we need more actionable issues as well. Not all issues will go into the project — we are still trying out how this will work.
+We now trying out the new **[[GitHub Projects Feature|https://github.com/clojurebridge-berlin/organization/projects/2]]** over the previous, oft neglected Trello board. This means we are still using the issues as before, but we need more actionable issues as well. Not all issues will go into the project — we are still trying out how this will work.
 
 **Daily banter** happens in the **[[Slack channel|https://clojuredojo.slack.com/messages/clojurebridge-orga/team/]]**. Keep in mind that not everyone will see what you post in Slack, and eventually your posts will disappear or at least become hard to find. **Make sure anything of importance also ends up in the wiki or in the Github issues.** (If you do not have access yet, please contact Jelle, Franka, or Ben, who have invite rights.)
 
@@ -57,7 +57,7 @@ Someone of the core team attends the monthly ClojureBridge Board meetings, to ke
 
 Everyone who wants to help can be part of the volunteer team. You can invest as much or as little time as you have available. 
 
-The main place to watch for things you can do is [[the Trello board|https://trello.com/b/2ekxQ0uS/clojurebridge-berlin-todos]]. If you need help or info to complete a task you can ask for it on Slack.
+The main place to watch for things you can do is issues on this project and the [[github project tracker|https://github.com/clojurebridge-berlin/organization/projects/2]]. If you need help or info to complete a task you can ask for it on Slack.
 
 The best thing to do is to meet occasionally in small groups to work on stuff together.
 
