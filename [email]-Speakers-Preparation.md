@@ -8,7 +8,7 @@
 
 Dear {{name}},
 
-I wanted to send you some information regarding your talk at ClojureBridge Berlin. We're very much looking forward to having you speak. 
+I wanted to send you some information regarding your talk at ClojureBridge Berlin. We're very much looking forward to having you speak. If you have any questions, or need any assistance, please reach out to dani@tomlinson.io and she'll be happy to help.
 
 - Firstly: please fill out this speaker registration form by the end of this week: {{link}}.
 
@@ -17,7 +17,7 @@ I wanted to send you some information regarding your talk at ClojureBridge Berli
 - You can choose to give your talk in EN or DE. I would propose the
 following languages for you: {{language}}
 
-- Please check out our Code of Conduct again and make sure your slides and your words conform with it. If you have questions or are unsure please don't hesitate to ask me for help. http://berlincodeofconduct.org/
+- Please check out our Code of Conduct again and make sure your slides and your words conform with it. If you have questions or are unsure please don't hesitate to ask Dani for help. http://berlincodeofconduct.org/
 
 - Note please that our attendees are women and non-binary people, and the coaches and speakers are people of various genders. Therefore, please refrain from addressing your audience with gender-specific terms ("hello ladies", "welcome guys", etc). Better are expressions like "hi folks", "hello clojure-learners", "hi all" etc. 
 
@@ -29,7 +29,7 @@ following languages for you: {{language}}
 
 I think that could be interesting to people.
 
-- You can bring your own computer to present or use one of ours. WIFI, HDMI and Thunderbold adapters will be available at the venue. Please do bring a pdf version or email it to me - just in case.
+- You can bring your own computer to present or use one of ours. WIFI, HDMI, USB-C, and Thunderbolt adapters will be available at the venue. Please do bring a pdf version or email it to Dani - just in case.
 
 Date:
 - All lightning talks are on {{date}}. 
