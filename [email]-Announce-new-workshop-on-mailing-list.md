@@ -2,11 +2,36 @@ This is the email that gets sent to our Mailchimp mailing list to announce an up
 
 ---
 
-SUBJECT:
-
+SUBJECT: ClojureBridge Berlin: Registration open for free beginner's programming workshop 6-7 October 2017!
 ---
 
-(EN version)
+Join us for a day of exploring programming through creative visual projects, with friendly coaches to guide your learning experience!
+
+[ClojureBridge](http://clojurebridge-berlin.org) is a programming workshop for women and non-binary people, introducing the programming language Clojure in a safe space for learning and asking questions. Want to experiment with something new and different for fun? This is for you! Curious about programming but have no idea where to begin? Come join us! Maybe you know how to write code, but don't know how to get started with building things, or want to learn a new language? This is for you, too. Not sure if you identify as a woman or as non-binary? That's okay, we totally accept you, come learn with us!
+
+**Location**: [Wooga, Saarbrücker Str. 38, 10405 Berlin](https://www.google.de/maps/place/Wooga/@52.5287069,13.4139955,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84e05ac31e3a9:0x69f3e8333126bae7!8m2!3d52.5287037!4d13.4161895)
+
+**Dates**:
+
+- Friday 6/10, 6pm
+
+  Install party! Preparing our computers for the workshop. A vegan dinner is provided.
+
+- Saturday 7/10, 9am to 6pm
+
+  The workshop! Learning, coding, and talks from women and non-binary people about their experiences with programming in work and life. Vegan breakfast and lunch provided.
+
+**Price**: Free!
+
+
+You will learn to program at ClojureBridge, but it's also so much more. It's an invitation to join the broader Clojure and programming communities, a welcoming place to ask questions, collaborate on projects and ideas, find opportunities, and make friends and connections, long after the event is over. 
+
+Please bring a computer to the event. If not, no problem, just let us know and we'll work it out. If you have other questions or concerns or random thoughts, feel free to reply directly to this email and a friendly human will respond (:
+
+
+Hope to see you there!
+
+- the [ClojureBridge Berlin](http://clojurebridge-berlin.org) orga
 
 ---
 
