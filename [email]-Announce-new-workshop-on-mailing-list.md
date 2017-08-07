@@ -13,11 +13,11 @@ Join us for a day of exploring programming through creative visual projects, wit
 
 **Dates**:
 
-- Friday 6/10, 6pm
+- Friday 6/10 October, 6pm
 
   Install party! Preparing our computers for the workshop. A vegan dinner is provided.
 
-- Saturday 7/10, 9am to 6pm
+- Saturday 7/10 October, 9am to 6pm
 
   The workshop! Learning, coding, and talks from women and non-binary people about their experiences with programming in work and life. Vegan breakfast and lunch provided.
 
