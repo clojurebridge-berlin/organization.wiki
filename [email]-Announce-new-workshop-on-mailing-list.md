@@ -31,7 +31,7 @@ Please bring a computer to the event. If not, no problem, just let us know and w
 
 Hope to see you there!
 
-- the [ClojureBridge Berlin](http://clojurebridge-berlin.org) orga
+~ The [ClojureBridge Berlin](http://clojurebridge-berlin.org) orga
 
 ---
 
