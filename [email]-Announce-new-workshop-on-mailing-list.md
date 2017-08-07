@@ -2,7 +2,7 @@ This is the email that gets sent to our Mailchimp mailing list to announce an up
 
 ---
 
-SUBJECT: ClojureBridge Berlin: Registration open for free beginner's programming workshop 6-7 October 2017!
+SUBJECT: Registration open for free beginner's programming workshop 6-7 October 2017!
 ---
 
 Join us for a day of exploring programming through creative visual projects, with friendly coaches to guide your learning experience!
