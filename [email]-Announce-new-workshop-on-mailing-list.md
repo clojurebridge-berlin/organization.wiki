@@ -21,7 +21,7 @@ Join us for a day of exploring programming through creative visual projects, wit
 
   The workshop! Learning, coding, and talks from women and non-binary people about their experiences with programming in work and life. Vegan breakfast and lunch provided.
 
-You will learn to program at ClojureBridge, but it's also so much more. It's an invitation to join the broader Clojure and programming communities, a welcoming place to ask questions, collaborate on projects and ideas, find opportunities, and make friends and connections, long after the event is over. 
+You will begin your programming journey at ClojureBridge, but it's also so much more than a workshop. It's an invitation to join the broader Clojure and programming communities, a welcoming place to ask questions, collaborate on projects and ideas, find opportunities, and make friends and connections, long after the event is over. 
 
 Please bring a computer to the event. If not, no problem, just let us know and we'll work it out. If you have other questions or concerns or random thoughts, feel free to reply directly to this email and a friendly human will respond (:
 
