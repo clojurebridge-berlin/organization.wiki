@@ -2,48 +2,52 @@
 
 :memo:  [CLICK HERE TO FILL IN THIS TEMPLATE](https://wiki-templator.herokuapp.com/fill-in) :memo: 
 
-⚠️ Please update this for a better briefing and assign a mentor.
-
 ---
+​​
+Hello {{speaker name}},
 
-Dear {{name}},
+I'm excited that you are interested in giving a talk at [ClojureBridge](http://clojurebridge-berlin.org)! Here's some information about the process:
 
-I wanted to send you some information regarding your talk at ClojureBridge Berlin. We're very much looking forward to having you speak. If you have any questions, or need any assistance, please reach out to dani@tomlinson.io and she'll be happy to help.
+**Registration**: 
 
-- Firstly: please fill out this speaker registration form by the end of this week: {{link}}.
+- Please fill out the [speaker registration form]({{speaker registration form url}}) this week! It's okay if you don't have a set talk title, you can email us later with updates.
+- We also welcome you to participate in the ClojureBridge experience yourself! Register as a [coach](https://docs.google.com/forms/d/e/1FAIpQLSeU6uJ8OqDsBS_p96DESwK2FHhaDdCltWguDxzJn0feSH2N3w/viewform) or [attendee](https://docs.google.com/forms/d/e/1FAIpQLSf8DEFcZSwurfAoDcznhJ-IunOssfui63M-7kXJsg8nG_U9mg/viewform). 
 
-- The talk should be 5 minutes.
+**About the talk**:
 
-- You can choose to give your talk in EN or DE. I would propose the
-following languages for you: {{language}}
+- The format is lightning talks, 5 minutes long.
+- You can choose to give your talk in EN or DE. We aim to have a mix of both, so I'd recommend giving a talk in {{language recommendation: English, German}}
+- Ideas of how to introduce yourself: 
+  - what made you interested in technology, why are you interested in it?
+  - what are you doing/working as today?
+  - what was your journey into programming like?
+- It would be awesome to hear about your experiences with Clojure, but the talk doesn't have to involve Clojure. We want to inspire our learners with personal journeys, interesting multi-disciplinary adventures with coding, having fun and getting creative with programming, and other motivating topics!
+- You can bring your own computer to present or use one of ours. WIFI, HDMI, USB-C, and Thunderbolt adapters will be available at the venue. Please do bring a pdf version or email it to {{orga member who is coordinating speakers - name}} - just in case.
 
-- Please check out our Code of Conduct again and make sure your slides and your words conform with it. If you have questions or are unsure please don't hesitate to ask Dani for help. http://berlincodeofconduct.org/
 
-- Note please that our attendees are women and non-binary people, and the coaches and speakers are people of various genders. Therefore, please refrain from addressing your audience with gender-specific terms ("hello ladies", "welcome guys", etc). Better are expressions like "hi folks", "hello clojure-learners", "hi all" etc. 
+I'm sure this is all familiar to you, but as a formality here's some more details on etiquette:
 
-- Be mindful of your audience. Most of our attendees are people who have never programmed before or only a very small bit. Try not to assume technical knowledge, and explain any technical terms if you must use them. 
+- Note please that our attendees are women and non-binary people, and the coaches and speakers are people of various genders. Therefore, please refrain from addressing your audience with gender-specific terms ("hello ladies", "welcome guys", etc). Instead, use gender-neutral phrases such as "hi folks", "hello clojure learners", "hey all", "hey everyone".
+- Be mindful of your audience. Most of our attendees have never programmed before, or only a little bit. Don't assume any technical knowledge, and explain things simply.
+- Please check out our Code of Conduct again and make sure your slides and your words conform with it. If you have questions or are unsure please don't hesitate to ask {{orga member who is coordinating speakers - name}} for help. http://berlincodeofconduct.org/
 
-- Perhaps you can introduce yourself with 2 questions:
-   - what made you interested in technology/ why are you interested in it?
-   - what are you doing/working as today? 
 
-I think that could be interesting to people.
+**Date and time**:
 
-- You can bring your own computer to present or use one of ours. WIFI, HDMI, USB-C, and Thunderbolt adapters will be available at the venue. Please do bring a pdf version or email it to Dani - just in case.
+All lightning talks are on Saturday afternoon, {{workshop date, e.g. October 7}}.
 
-Date:
-- All lightning talks are on {{date}}. 
-- Check in will be around {{time}}.
-- We provide a vegan buffet lunch for you before your talk. (And coffee, should you want it!)
+- Check-in: drop by between 12:00-13:00 to get registered, settled, and grab a beverage!
+- Lunch: 13:00-14:00. We provide a vegan buffet lunch for you before your talk.
 - The lightning talks take place after lunch, approximately around 14:00. We will have 5 lightning talks.
-- After the talk, we start with coaching again. If you're not participating in the workshop as attendee or coach, you may hang around a bit but please leave before our closing demos. These are for attendees & coaches only. 
+- After the talks, we start with coaching again. If you're not participating in the workshop as attendee or coach, you may hang around a bit but please leave before our closing demos. These are for attendees & coaches only.
 
-Location:
-{{address}}
+**Location**: 
 
-There is a sign on the door with a phone number. If no-one is at the door when you arrive, please give us a call and someone will pick you up downstairs. 
+{{event location company name}}
 
-If you have further questions please let me know. 
+{{event location address}}
 
-See you soon & looking forward to your talk ❤️
 
+There will be a sign on the door with a phone number. If no one is at the door when you arrive, please give us a call and someone will pick you up downstairs.
+
+If you have any questions, or need any assistance, please reach out to {{orga member who is coordinating speakers - name}} ({{orga member who is coordinating speakers - email}}), {{orga member who is coordinating speakers - pronoun (she is/he is/they are)}} organising the lightning talk session and happy to help. See you soon!
