@@ -26,7 +26,7 @@ You will begin your programming journey at ClojureBridge, but it's also so much 
 If you have questions or concerns or random thoughts, feel free to reply directly to this email and a friendly human will respond (:
 
 
-Hope to see you there!
+Pass along the news, bring a friend—learning is more fun together. Hope to see you there!
 
 ~ The [ClojureBridge Berlin](http://clojurebridge-berlin.org) orga
 
