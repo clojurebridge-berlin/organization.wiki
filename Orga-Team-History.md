@@ -7,7 +7,7 @@ Write your name exactly how you'd like it to appear on the website, and the url 
 | Bettina               | https://twitter.com/thatbettina    |
 | Franka             | https://twitter.com/franschm       | 2,3,4,5
 | Jelle                 | https://twitter.com/jellea         |
-| Julia                 | https://twitter.com/anderspree     |
+| Julia                 | https://twitter.com/anderspree     | 3,4,5
 | Lisa                  | http://lislis.de                   |
 | Malwine               | https://twitter.com/malweene       |
 | Martin                | https://twitter.com/martinklepsch  |
