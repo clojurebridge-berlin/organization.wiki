@@ -5,7 +5,7 @@ Write your name exactly how you'd like it to appear on the website, and the url 
 | Arne                  | https://twitter.com/plexus         | 1,2,3,4
 | Ben                   | https://twitter.com/socksy         |
 | Bettina               | https://twitter.com/thatbettina    |
-| Franziska             | https://twitter.com/franschm       |
+| Franka             | https://twitter.com/franschm       | 2,3,4,5
 | Jelle                 | https://twitter.com/jellea         |
 | Julia                 | https://twitter.com/anderspree     |
 | Lisa                  | http://lislis.de                   |
