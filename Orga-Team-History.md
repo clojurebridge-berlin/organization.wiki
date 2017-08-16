@@ -2,7 +2,7 @@ Write your name exactly how you'd like it to appear on the website, and the url 
 
 | name                  | twitter or url                     | ClojureBridges  |
 | --------------------- |------------------------------------| ----------------|
-| Arne                  | https://twitter.com/plexus         |
+| Arne                  | https://twitter.com/plexus         | 1,2,3,4
 | Ben                   | https://twitter.com/socksy         |
 | Bettina               | https://twitter.com/thatbettina    |
 | Franziska             | https://twitter.com/franschm       |
