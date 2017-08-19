@@ -19,7 +19,7 @@ Wir sind auch auf Twitter [(@ClojureBridgeDE)](https://twitter.com/ClojureBridge
 
 This free 2-day programming workshop will be held in Berlin, Germany, on {{date_en}}, and is intended for women✳ with little or no programming experience. We will use Clojure, a modern programming language, to introduce you to fundamental programming concepts and build a sample app using Clojure. 
 
-✳ We are offing this workshop to help make the Clojure community more accessible to a diverse range of participants. As such, registration is open to people who identify as a woman or have a nonbinary gender identity. Note that our coaches and organizers who will also be present at the event are members of the local Clojure community of various genders.
+✳ We are offering this workshop to help make the Clojure community more accessible to a diverse range of participants. As such, registration is open to people who identify as a woman or have a nonbinary gender identity. Note that our coaches and organizers who will also be present at the event are members of the local Clojure community of various genders.
 
 We'll meet up Friday late afternoon to install all of the software you need, and then spend Saturday learning and writing code. You will learn and practice in small groups of 2 to 4 attendees each.
 
