@@ -5,7 +5,7 @@
 Dieser 2-tägige Workshop findet am {{date_de}} in Berlin statt und ist für Anfängerinnen bestimmt mit keiner oder wenig Erfahrung im Programmieren. Wir geben euch eine Einführung in die moderne Programmiersprache Clojure, um euch einige fundamentale Programmierkonzepte vorzustellen. Im Workshop werdet ihr auch eine App mit Clojure bauen. 
 Wir treffen uns am Freitag Abend, um die Software zu installieren, die wir brauchen werden. Am Samstag werden wir dann den ganzen Tag lernen und programmieren. Ihr werdet in kleinen Gruppen zwischen 2 - 4 Personen lernen. Um euch anzumelden, solltet ihr euch als Frau identifizieren. Männer sind willkommen, wenn sie als Begleitung einer Teilnehmerin kommen.
 
-Für den Workshop braucht ihr einen Laptop mit einem aktuellen Betriebssystem(Linux, Windows or Mac). Falls du keinen Laptop hast oder Fragen zu deinem Gerät, schreib uns gerne eine Mail.
+Für den Workshop braucht ihr einen Laptop mit einem aktuellen Betriebssystem (Linux, Windows or Mac). Falls du keinen Laptop hast oder Fragen zu deinem Gerät, schreib uns gerne eine Mail.
 
 Für alle anderen Frage, schreibt uns auch gerne: clojurebridge.berlin@gmail.com
 
