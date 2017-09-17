@@ -16,6 +16,8 @@ We would like to know upfront whether you’re still able to make it on the {{Wo
 
 If you are going to attend we will send you another mail with more details.
 
+We asked on the signup form if you are interested in child care. If you still are, please let us know asap and confirm the age of your child. 
+
 {{Extra|> Optional: information about Euroclojure grants}}
 
 ClojureBridge Berlin Team
@@ -32,7 +34,9 @@ Wir bitten dich, uns deine Teilnahme oder Absage bis {{Deadline date DE}} zu bes
 
 Wenn du dabei bist, schicken wir dir bald eine Mail mit mehr Details zum Event.
 
-{{Extra DE|> Optional: Information über Euroclosure Stipendien}}
+Wir bieten auch Kinderbetreuung am Event an. Wenn du Interesse hast, dann sag uns so schnell wie moeglich Bescheid und nenne auch das Alter deines Kindes. 
+
+{{Extra DE|> Optional: Information über Euroclojure Stipendien}}
 
 Vielen Dank und bis bald!
 
