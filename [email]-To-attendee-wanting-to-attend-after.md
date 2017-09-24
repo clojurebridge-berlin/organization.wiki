@@ -22,6 +22,8 @@ However, don't give up hope — there are some similar workshops and initiatives
 * https://www.meetup.com/Women-Who-Go-Berlin/ 
 * https://codebar.io/berlin
 
+There's also [this spreadsheet](https://docs.google.com/spreadsheets/d/1TO8SpiSHnwTc6n0P9Tw2Crsmw40xb62R7IM2vxwksFg/edit#gid=0) with a complete overview of similar initiatives in Berlin. Note that not all of these are exclusive to underrepresented groups.
+
 Good luck!
 
 [*PERSON*] from the ClojureBridge Berlin team
