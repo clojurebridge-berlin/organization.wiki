@@ -6,9 +6,9 @@
 
 Hello!
 
-You signed up to be coach at the upcoming **ClojureBridge Berlin workshop on {{workshop_date|25th & 26th November}}**. 
+You signed up to be coach at the upcoming ClojureBridge Berlin workshop on {{workshop_date|25th & 26th November}}. 
 
-There is a mandatory coaches training next week {{date|Thursday 17th November}}, at {{host_company|Microsoft}} at 19:00. If you can't make it to the training or the workshop, please reply to this email.
+There is a mandatory coaches training next week **{{date|Thursday 17th November}}, {{start-time|19:00}} at {{host_company|Microsoft}}**. If you can't make it to the training or the workshop, please reply to this email.
 
 We do this coaches' event to:
 
