@@ -28,7 +28,9 @@
 
 * [ ] Set out breakfast 
 * [ ] turn on coffee machine 
-* [ ] prepare a name tag table
+* [ ] prepare a name tag table 
+* [ ] put up all-gender bathroom signs and signs pointing out the direction of toilets
+* [ ] put up signs leading from entrance to auditorium
 * [ ] put study group signup sheet next to name tags with pens
 * [ ] have someone standing downstairs & upstairs 
 * [ ] check people in (on a list)
