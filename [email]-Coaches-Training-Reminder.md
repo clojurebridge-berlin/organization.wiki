@@ -18,15 +18,15 @@ We do this coaches' event to:
 
 We start at 19:00 with catered vegan food and social time, then a presentation and discussion groups. It's a great opportunity to connect with your fellow coaches, and with us, the organizers.
 
-Location:
+**Location**:
 {{address|Microsoft
 Karl-Liebknecht-Straße 32
 10178 Berlin}}
 
-Time:
+_Time_:
 Thursday, {{date}}, 19:00
 
-Nearest U-bahn:
+**Nearest U-bahn**:
 {{Nearest_ubahn|Alexanderplatz}}
 
 Thank you very much from the whole team, and see you there!
