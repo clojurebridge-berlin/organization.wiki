@@ -11,6 +11,7 @@
 * [ ] get some spare key cards 
 * [ ] extra verlaengerungskabel + chargers?
 * [ ] prepare badges: visualize role on the badge: coach, attendee, volunteer
+* [ ] acquire badges/name tag stickers
 * [ ] decide on quiet room - make sure it's easily/discreetly accessible
 * [ ] print list of venue emergency contacts
 * [ ] print sign for quiet room saying `Quiet room | Ruhe Raum`
