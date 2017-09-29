@@ -12,11 +12,13 @@
 * [ ] extra verlaengerungskabel + chargers?
 * [ ] prepare badges: visualize role on the badge: coach, attendee, volunteer
 * [ ] acquire badges/name tag stickers
+* [ ] acquire markers and pens for study group sheet and name tag creation
 * [ ] decide on quiet room - make sure it's easily/discreetly accessible
 * [ ] print list of venue emergency contacts
 * [ ] print sign for quiet room saying `Quiet room | Ruhe Raum`
 * [ ] print sign for toilets incl. all gender bathroom sign
 * [ ] print check-in lists for coaches/attendees
+* [ ] print study group signup sheet
 * [ ] prepare a list of who is inside the building for emergency (may be a column in the above)
 * [ ] print code of conduct + guest policy
 * [ ] print out [responding to CoC guidelines](http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Responding_to_reports)
@@ -27,6 +29,7 @@
 * [ ] Set out breakfast 
 * [ ] turn on coffee machine 
 * [ ] prepare a name tag table
+* [ ] put study group signup sheet next to name tags with pens
 * [ ] have someone standing downstairs & upstairs 
 * [ ] check people in (on a list)
 
