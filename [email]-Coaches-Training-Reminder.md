@@ -4,24 +4,19 @@
 
 ---
 
-Hi everyone,
+Hello!
 
-You signed up to be coach at the upcoming **ClojureBridge Berlin workshop on {{workshop_date|25th & 26th November}}**. Thanks a lot, we're very happy to have you on board!
+You signed up to be coach at the upcoming **ClojureBridge Berlin workshop on {{workshop_date|25th & 26th November}}**. 
 
-As mentioned on the sign up form, we will have a "coaches training" evening, next week {{date|Thursday 17th November}}, at {{host_company|Microsoft}} at 19:00. There will be food!
+There is a mandatory coaches training next week {{date|Thursday 17th November}}, at {{host_company|Microsoft}} at 19:00. If you can't make it to the training or the workshop, please reply to this email.
 
-**The coaches training is heavily recommended, especially if you've never coached before. If you can't make it to the coaches training night, please send us an email.**
+We do this coaches' event to:
 
-We do this coaches event to:
+* go over what it means to be a successful teacher and to be sensitive to the students' needs
+* go over some practical details such as schedules and bathrooms locations
+* agree on the workshop approach, the atmosphere we want to cultivate, and the curriculum
 
-* go over what it means to be a good teacher and to be sensitive to the students' needs
-* go over some practical things
-* agree on the workshop approach and curriculum
-
-We start at 19:00 with some food and give people a chance to arrive and say hi.
-After that we will go over some practicalities to make sure everyone is on the same page. Afterwards, the bulk of the evening, is centred around group discussion of various topics.
-
-If you've attended the coaches training before it's no longer mandatory, but we do highly recommend it. As we said before, just drop us an email if you won't be able to make it. It's a great opportunity to connect with your fellow coaches, and with us, the organizers. We have trimmed the presentation a bit so it won't get too late.
+We start at 19:00 with catered vegan food and social time, then a presentation and discussion groups. It's a great opportunity to connect with your fellow coaches, and with us, the organizers.
 
 Location:
 {{address|Microsoft
@@ -34,4 +29,4 @@ Thursday, {{date}}, 19:00
 Nearest U-bahn:
 {{Nearest_ubahn|Alexanderplatz}}
 
-Thanks a lot from the whole team!
+Thank you very much from the whole team, and see you there!
