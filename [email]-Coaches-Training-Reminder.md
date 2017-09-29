@@ -8,7 +8,7 @@ Hello,
 
 You signed up to be coach at the upcoming ClojureBridge Berlin workshop!
 
-There is a training next week **{{date|Thursday 17th November}}, {{start-time|19:00}} at {{host_company|Microsoft}}**, mandatory for first-time coaches. If you can't make it to the training or can no longer attend the workshop on {{workshop_date|25th & 26th November}}, please reply to this email.
+There is a training next week **{{date|Thursday 17th November}}, {{start-time|19:00}} at {{host_company|Microsoft}}**, mandatory for first-time coaches. If you can't make it to the training or can no longer attend the workshop on {{workshop_date|26th November}}, please reply to this email.
 
 We do this coaches' event to:
 
