@@ -23,7 +23,7 @@ We start at 19:00 with catered vegan food and social time, then a presentation a
 Karl-Liebknecht-Straße 32
 10178 Berlin}}
 
-_Time_:
+**Time**:
 Thursday, {{date}}, 19:00
 
 **Nearest U-bahn**:
