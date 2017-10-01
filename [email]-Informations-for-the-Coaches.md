@@ -17,7 +17,7 @@ Wooga
 Saarbrücker Str 38    
 Berlin     
 
-You'll find a picture of the venue entrance attached. There should be someone there to let you in, if not, you will find  a phone number on the door so you can still get in.  
+You'll find a picture of both venues' entrances attached. There should be someone there to let you in, if not, you will find  a phone number on the door so you can still get in.  
 
 Here are a few things to keep in mind:
 
