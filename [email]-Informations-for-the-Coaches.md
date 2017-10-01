@@ -42,9 +42,12 @@ Please check out the curriculum you will use at the workshop:
 It may be helpful to install Nightcode, the editor we use for ClojureBridge. We use the latest version which you can find here: 
 - Nightcode Editor - https://github.com/oakes/Nightcode/releases/
 
+After covering the basics with the curriculum in the morning, you should encourage students to try their hands on graphical programming with Quil after lunch. 
+
 Also see these resources: 
 
 - Quil Library: http://quil.info
+- Quil Examples: http://quil.info/examples
 - ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
 - Experimental curriculum - https://www.maria.cloud/
 
