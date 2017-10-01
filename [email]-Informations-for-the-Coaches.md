@@ -46,6 +46,7 @@ Also see these resources:
 
 - Quil Library: http://quil.info
 - ClojureBridge Community Docs - http://clojurebridge.github.io/community-docs/index.html
+- Experimental curriculum - https://www.maria.cloud/
 
 Finally we can recommend this great guide on being a good coach in case you want to dig a bit deeper: http://coaching.rubymonstas.org/
 
