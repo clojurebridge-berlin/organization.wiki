@@ -13,9 +13,9 @@ Nearest U-bahn: Alexanderplatz.
 
 The location for ClojureBridge Workshop on SATURDAY is: 
 
-Wooga 
-Saarbrücker Str 38
-Berlin
+Wooga     
+Saarbrücker Str 38    
+Berlin     
 
 You'll find a picture of the venue entrance attached. There should be someone there to let you in, if not, you will find  a phone number on the door so you can still get in.  
 
