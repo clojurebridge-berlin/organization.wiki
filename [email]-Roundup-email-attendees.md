@@ -37,7 +37,7 @@ Wir hoffen, du hattest sehr viel Spaß dabei Neues zu lernen oder anderen beim L
 
 **Tritt unserer Lern-Gruppe bei.** Wir treffen uns jeden Mittwoch. Finde mehr Infos hier: http://clojurebridge-berlin.org/learners-group/ Die erste Lerngruppe findet nächsten Mittwoch, den 18. Oktober, 19 Uhr, bei co.up (Adalbertstr. 8) statt. Ruf +49173-7253057 an, falls du es nicht findest.
 
-**Unsere Speakerinnen** Hier findest du eine Übersicht aller Speakerinnen, die bei ClojureBridge gesprochen haben, inkl Link zu ihren Präsentationen: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
+**Unsere SpeakerInnen** Hier findest du eine Übersicht aller Speakerinnen, die bei ClojureBridge gesprochen haben, inkl Link zu ihren Präsentationen: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
