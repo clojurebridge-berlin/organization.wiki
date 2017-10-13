@@ -14,7 +14,7 @@ We certainly did.
 
 **Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this free online tutorial to you: http://www.braveclojure.com/introduction
 
-**Join a project group.** Our learning group happens every Wednesday. Find more info here http://clojurebridge-berlin.org/learners-group/. The first one is **next Wednesday**, October 18, at co.up, 7pm, Adalbertstr. 8. Call +49173-7253057 if you get lost.
+**Join a project group.** Our learning group happens every Wednesday. Find more info here http://clojurebridge-berlin.org/learners-group/. The first one is **next Wednesday**, October 18, at co.up, 7pm, Adalbertstr. 8. 
 
 **Our speakers** Here you can find an overview of all speakers who gave lightning talks, and a link to their presentation: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
 
@@ -35,7 +35,7 @@ Wir hoffen, du hattest sehr viel Spaß dabei Neues zu lernen oder anderen beim L
 
 **Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes, kostenloses Online-Tutorial: http://www.braveclojure.com/introduction
 
-**Tritt unserer Lern-Gruppe bei.** Wir treffen uns jeden Mittwoch. Finde mehr Infos hier: http://clojurebridge-berlin.org/learners-group/ Die erste Lerngruppe findet nächsten Mittwoch, den 18. Oktober, 19 Uhr, bei co.up (Adalbertstr. 8) statt. Ruf +49173-7253057 an, falls du es nicht findest.
+**Tritt unserer Lern-Gruppe bei.** Wir treffen uns jeden Mittwoch. Finde mehr Infos hier: http://clojurebridge-berlin.org/learners-group/ Die erste Lerngruppe findet nächsten Mittwoch, den 18. Oktober, 19 Uhr, bei co.up (Adalbertstr. 8) statt.
 
 **Unsere SpeakerInnen** Hier findest du eine Übersicht aller Speakerinnen, die bei ClojureBridge gesprochen haben, inkl Link zu ihren Präsentationen: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
 
