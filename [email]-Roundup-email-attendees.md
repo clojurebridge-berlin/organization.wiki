@@ -16,7 +16,7 @@ We certainly did.
 
 **Join a project group.** Our learning group happens every Wednesday. Find more info here http://clojurebridge-berlin.org/learners-group/. The first one is **next Wednesday**, October 18, at co.up, 7pm, Adalbertstr. 8. 
 
-**Our speakers** Here you can find an overview of all speakers who gave lightning talks, and a link to their presentation: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
+**Our speakers** You can find an overview of all speakers who gave lightning talks, and a link to their presentation on our Twitter page: [link](https://twitter.com/ClojureBridgeDe/status/916656988876091392)
 
 If you have questions of any kind, just reply to this email.  
 We're already looking forward to seeing you again.
@@ -37,7 +37,7 @@ Wir hoffen, du hattest sehr viel Spaß dabei Neues zu lernen oder anderen beim L
 
 **Tritt unserer Lern-Gruppe bei.** Wir treffen uns jeden Mittwoch. Finde mehr Infos hier: http://clojurebridge-berlin.org/learners-group/ Die erste Lerngruppe findet nächsten Mittwoch, den 18. Oktober, 19 Uhr, bei co.up (Adalbertstr. 8) statt.
 
-**Unsere SpeakerInnen** Hier findest du eine Übersicht aller Speakerinnen, die bei ClojureBridge gesprochen haben, inkl Link zu ihren Präsentationen: [link](https://gist.github.com/vsmart/0bc1cad6978537a5a408b1f1c21e0cb8)
+**Unsere SpeakerInnen** Auf Twitter findest du eine Übersicht aller SpeakerInnen, die bei ClojureBridge gesprochen haben, inkl Link zu ihren Präsentationen: [link](https://twitter.com/ClojureBridgeDe/status/916656988876091392)
 
 Solltest du Fragen jeglicher Art haben, antworte einfach auf diese Email. 
 Ansonsten freuen wir uns, euch bald wiederzusehen.
