@@ -10,7 +10,7 @@ First of all, we want to thank all of you for joining last weekend's ClojureBrid
 We hope you had a lot of fun learning new things and helping others doing so.  
 We certainly did.
 
-**Feedback** We would love to hear your opinion. Please give us feedback: http://aka.ms/clojurebridge-feedback
+**Feedback** We would love to hear your opinion. Please give us feedback: https://goo.gl/forms/lMzaJmusdWovhr1D2
 
 **Online Tutorials.** If you want to keep learning Clojure at home, we can recommend this free online tutorial to you: http://www.braveclojure.com/introduction
 
@@ -31,7 +31,7 @@ Hallo,
 wir möchten uns bei Dir für deine Teilnahme am ClojureBridge-Workshop bedanken. 
 Wir hoffen, du hattest sehr viel Spaß dabei Neues zu lernen oder anderen beim Lernen zu helfen! 
 
-**Feedback** Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: http://aka.ms/clojurebridge-feedback
+**Feedback** Wir würden sehr gerne deine Meinung hören. Bitte gib uns Feedback: https://goo.gl/forms/lMzaJmusdWovhr1D2
 
 **Weiterlernen - Online-Tutorial.** Wenn du mit Clojure zu Hause weitermachen willst, findest du hier ein gutes, kostenloses Online-Tutorial: http://www.braveclojure.com/introduction
 
