@@ -8,7 +8,7 @@ First things first: this will be the last email from us - to stay in touch with 
 
 ## Learning group 
 
-Our learner's group continues to meet every week Wednesdays at 7pm. At the moment, we meet at the  co-up coworking space, 3. floor, near U8/U1 Kottbusser Tor. If you want to join but aren't sure where we meet that day, just shoot us an email on a Wednesday and let us know you're coming. We also accept new learners any time - so still drop by in 2 months if you need a little summer break from programming. 
+Our learner's group continues to meet every week Wednesdays at 7pm. At the moment, we meet at the  co-up coworking space, 3. floor, near U8/U1 Kottbusser Tor. If you want to join but aren't sure where we meet that day, just shoot us an email on a Wednesday and let us know you're coming. We also accept new learners any time - so still drop by in 2 months if you need a little break from programming. 
 
 You can find this and more information on this page as well http://clojurebridge-berlin.org/learners-group/
 
@@ -45,7 +45,7 @@ Zuallerst ein Wort von uns: dies wird die letzte Email sein, die du von unserem 
 
 ## Lerngruppe
 
-Unsere Lerngruppe trifft sich wie gehabt jeden Mittwoch 19 Uhr. Wir würden uns sehr freuen, ein paar Gesichter vom Workshop wiederzusehen! Im Moment treffen wir uns bei co-up coworking space 3. Etage, nahe U8/U1 Kottbusser Tor. Jedoch ändert sich die Location auch gelegentlich - wenn du nicht sicher bist, schreibe uns doch einfach vorher eine Email und frage nach. Du kannst jederzeit beitreten und bist auch gern in 2 Monaten willkommen, wenn du vom Programmieren erstmal eine kleine Sommerpause brauchst. 
+Unsere Lerngruppe trifft sich wie gehabt jeden Mittwoch 19 Uhr. Wir würden uns sehr freuen, ein paar Gesichter vom Workshop wiederzusehen! Im Moment treffen wir uns bei co-up coworking space 3. Etage, nahe U8/U1 Kottbusser Tor. Jedoch ändert sich die Location auch gelegentlich - wenn du nicht sicher bist, schreibe uns doch einfach vorher eine Email und frage nach. Du kannst jederzeit beitreten und bist auch gern in 2 Monaten willkommen, wenn du vom Programmieren erstmal eine kleine Pause brauchst. 
 
 ## Clojure Slack
 
