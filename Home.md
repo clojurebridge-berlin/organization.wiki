@@ -2,7 +2,7 @@
 
 This wiki is for organizers of the Berlin chapter of [ClojureBridge](http://www.clojurebridge.org/). Maybe you're looking for our [website](http://clojurebridge-berlin.github.io/)?
 
-We are currently planning the next workshop for the first Friday/Saturday of October 2017.
+We are currently taking a break from organizing. Feel free to have a look at our documentation on how we organized the workshops.
 
 
 
